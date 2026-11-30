@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senslife · Robots y autopartes</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d7261e'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='white' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='3' fill='white'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Robots en la línea, ¿personas fuera? · Senslife">
+<meta property="og:description" content="Robots industriales y empleo en la fabricación de autopartes de Coahuila, Nuevo León y Guanajuato, 2018–2025. FCA UNAM.">
+<meta property="og:image" content="og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Robots industriales y empleo en la fabricación de autopartes de Coahuila, Nuevo León y Guanajuato, 2018–2025. Equipo Senslife, FCA UNAM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#15171a,#eceef1);--soft:light-dark(#4b525b,#a9b0b8);--steel:light-dark(#5b6470,#8f98a3);--line:light-dark(#e2e4e7,#2b2f35);--panel:light-dark(#f4f5f6,#1a1d21);--red:#d7261e;--red2:light-dark(#a91a14,#ff5a4e);--yel:#ffd200;--blue:light-dark(#1f5fa8,#6ea8ff)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,60px);margin:0 0 10px;font-weight:800}
+h2{font-size:clamp(30px,3.6vw,42px);margin:0 0 14px;font-weight:700}
+h3{font-size:25px;margin:34px 0 8px;font-weight:700}
+p{margin:0 0 14px;max-width:72ch}
+a{color:var(--red2)}
+ul.plain{max-width:72ch;padding-left:1.2em}ul.plain li{margin-bottom:6px}
+.hero{background:var(--red);color:#fff;padding:22px max(4vw,16px) 0;position:relative;overflow:hidden}
+.hero .top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.brand{font-family:"Barlow Condensed";font-weight:800;font-size:22px;display:flex;align-items:center;gap:10px}
+.brand svg{width:30px;height:30px}
+.meta{font-size:14px;opacity:.92}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:end;margin-top:14px}
+.hgrid p{color:#fff;font-size:17.5px;opacity:.95}
+.scene{display:block;width:100%;height:auto;max-height:340px}
+.search input{font:16px Barlow;padding:10px 14px;border-radius:24px;border:2px solid rgba(255,255,255,.6);background:rgba(255,255,255,.14);color:#fff;width:min(260px,60vw);outline:none}
+.search input::placeholder{color:rgba(255,255,255,.85)}
+.search input:focus{border-color:#fff;background:rgba(255,255,255,.22)}
+.rail{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.track{display:flex;gap:4px;overflow-x:auto;padding:10px max(4vw,16px) 12px;scrollbar-width:thin}
+.track a{flex:1 0 auto;min-width:94px;text-decoration:none;color:var(--soft);font:600 14px/1.2 Barlow;padding:26px 6px 4px;text-align:center;border-radius:8px;position:relative}
+.track a b{display:block;font:700 15px "Barlow Condensed";color:var(--ink)}
+.track a::before{content:"";position:absolute;left:0;right:0;top:16px;height:4px;background:repeating-linear-gradient(90deg,var(--steel) 0 10px,transparent 10px 16px);opacity:.5}
+.track a:hover{background:var(--panel)}
+.track a[aria-current],.track a[aria-current] b{color:var(--red2)}
+.track a[aria-current]::after{content:"";position:absolute;left:50%;top:4px;width:34px;height:16px;margin-left:-17px;background:var(--red);clip-path:polygon(8% 100%,4% 60%,22% 30%,62% 20%,82% 45%,100% 60%,98% 100%);border-radius:3px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;max-width:1240px;margin:0 auto;padding:28px max(4vw,16px) 60px}
+.side{position:sticky;top:96px;align-self:start;font-size:15px}
+.side h4{font-size:17px;margin:0 0 8px}
+.side a{display:block;padding:7px 10px;border-radius:6px;text-decoration:none;color:var(--ink);border-left:3px solid transparent}
+.side a:hover{background:var(--panel)}
+.side a[aria-current]{border-left-color:var(--red);background:var(--panel);font-weight:600}
+.side .note{margin-top:18px;padding:12px;border-radius:8px;background:var(--panel);font-size:14px;color:var(--soft)}
+article section{display:none}
+article section.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.st{font:700 16px "Barlow Condensed";color:var(--red2);margin-bottom:4px}
+.lead{font-size:19px;max-width:68ch}
+.box{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0;background:var(--panel)}
+.box.ans{border-left:6px solid var(--red)}
+.box p:last-child{margin-bottom:0}
+.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:20px 0}
+.qa div{border-top:4px solid var(--red);padding-top:10px}
+.qa b{font:700 18px "Barlow Condensed";display:block;margin-bottom:4px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:14px;margin:22px 0}
+.figs div{padding:14px 0;border-bottom:2px solid var(--ink)}
+.figs strong{display:block;font:800 clamp(32px,4vw,44px)/1 "Barlow Condensed";color:var(--red2);white-space:nowrap}
+.figs span{font-size:14.5px;color:var(--soft)}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0}
+.team div{padding:12px 14px;border:1px solid var(--line);border-radius:10px}
+.team b{display:block}.team span{font-size:14px;color:var(--soft)}
+.bars{margin:16px 0}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 7em;gap:10px;align-items:center;padding:5px 0;font-size:15px}
+.row .b{height:22px;background:var(--line);border-radius:4px;overflow:hidden}
+.row .b i{display:block;height:100%;background:var(--red);border-radius:4px}
+.row .b i.q{background:var(--steel)}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.cap{font-size:14px;color:var(--soft);margin-top:6px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tabs button,.btn{font:600 15px Barlow;min-height:44px;padding:8px 16px;border-radius:22px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.cmp div{padding:16px;border-radius:12px;border:2px solid var(--line)}
+.cmp div.hi{border-color:var(--red)}
+.cmp h4{margin:0 0 6px;font-size:20px}
+.cmp p{margin:0}
+.tl{position:relative;margin:22px 0;padding-left:26px;border-left:4px solid var(--red)}
+.tl div{position:relative;margin-bottom:16px}
+.tl div::before{content:"";position:absolute;left:-35px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:4px solid var(--red)}
+.tl b{font:700 20px "Barlow Condensed";display:block}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:14px 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg)}
+.card .d{font-size:13.5px;color:var(--soft)}
+.card h4{margin:4px 0 6px;font-size:21px}
+.card .e{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:14.5px}
+.dr{display:grid;grid-template-columns:9em minmax(0,1fr);gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.dl{position:relative;height:34px}
+.dl .ln{position:absolute;top:16px;height:3px;background:var(--steel)}
+.dl .pt{position:absolute;top:8px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--steel)}
+.dl .pt.b{background:var(--red)}
+.dl .lb{position:absolute;top:-4px;font-size:13px;white-space:nowrap;transform:translateX(-50%);font-weight:600}
+.dl .lb.b{color:var(--red2)}
+.chart{margin:14px 0;border:1px solid var(--line);border-radius:12px;padding:14px}
+.chart svg{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-bottom:6px}
+.legend span::before{content:"";display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle;background:var(--c)}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin:16px 0}
+.ctl label{display:block;font-weight:600;margin:12px 0 6px}
+.ctl select{font:16px Barlow;width:100%;min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--steel);background:var(--bg);color:var(--ink)}
+.ctl input[type=range]{width:100%;accent-color:var(--red);height:30px}
+.seg{display:flex;gap:6px}.seg button{flex:1}
+.seg button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.dial{background:var(--ink);color:var(--bg);border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:center}
+.dial svg{width:100%;max-width:320px;height:auto;align-self:center}
+.dial .big{font:800 clamp(44px,6vw,64px)/1 "Barlow Condensed";text-align:center}
+.dial .sm{text-align:center;font-size:15px;opacity:.85}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 16px "Barlow Condensed";border-bottom:2px solid var(--ink)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.neg{color:var(--red2)}
+.scroll{overflow-x:auto}
+ol.steps{padding-left:0;list-style:none;counter-reset:s;max-width:76ch}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 52px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;font:800 20px/38px "Barlow Condensed";text-align:center}
+.refs p{padding-left:2em;text-indent:-2em;max-width:none;font-size:15px;overflow-wrap:anywhere}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;padding-top:18px;border-top:1px solid var(--line);flex-wrap:wrap}
+.pager a{text-decoration:none;font:700 19px "Barlow Condensed";color:var(--ink);padding:10px 0}
+.res{margin:6px 0 0;padding:0;list-style:none;position:absolute;right:max(4vw,16px);top:62px;width:min(360px,90vw);background:var(--bg);color:var(--ink);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:9;max-height:60vh;overflow:auto}
+.res li a{display:block;padding:10px 14px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);font-size:15px}
+.res li a b{display:block;font-family:"Barlow Condensed";font-size:17px}
+footer{background:var(--ink);color:var(--bg);padding:28px max(4vw,16px);font-size:14.5px}
+footer div{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+.arm{transform-box:fill-box;transform-origin:50% 0;animation:sw 3.2s ease-in-out infinite alternate}
+.arm.b{animation-delay:-1.6s}
+.spark{animation:fl .5s steps(2) infinite}
+@keyframes sw{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@keyframes fl{50%{opacity:.15}}
+@media(prefers-reduced-motion:reduce){.arm,.spark,article section.on{animation:none}}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.side{display:none}.hgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.calc,.cmp{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:6em minmax(0,1fr) 6em;font-size:14px}.dr{grid-template-columns:minmax(0,1fr)}table{font-size:13px}th,td{padding:6px 4px}}
+@media print{.rail,.side,.search,.pager,.hero .scene{display:none}article section{display:block!important}.wrap{display:block}}
+
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.skip{position:absolute;left:-999px;top:8px;background:var(--yel);color:#111;padding:8px 12px;border-radius:6px;z-index:20}
+.skip:focus{left:8px}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tbtn{font:600 14px Barlow;min-height:40px;padding:6px 14px;border-radius:20px;border:2px solid rgba(255,255,255,.6);background:transparent;color:#fff;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.tbtn:hover{background:rgba(255,255,255,.16)}
+.tbtn svg{width:16px;height:16px}
+.prog{height:4px;background:var(--line)}
+.prog i{display:block;height:100%;background:var(--red);width:0;transition:width .35s}
+.term{border-bottom:2px dotted var(--steel);cursor:help;position:relative}
+.term:hover::after,.term:focus::after{content:attr(data-tip);position:absolute;left:0;top:calc(100% + 6px);width:min(300px,70vw);background:var(--ink);color:var(--bg);font:500 14px/1.45 Barlow;padding:10px 12px;border-radius:8px;z-index:8;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.term:focus{outline:2px solid var(--yel)}
+.versus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.versus>div{border-radius:14px;padding:16px 18px;border:2px solid var(--line)}
+.versus>div.real{border-color:var(--red)}
+.versus h4{margin:0 0 10px;font-size:21px}
+.flow{display:flex;flex-direction:column;gap:6px}
+.flow span{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 12px;border-radius:8px;background:var(--panel);font-weight:600}
+.flow span em{font-style:normal;font:800 20px "Barlow Condensed";white-space:nowrap}
+.flow .up em{color:#1c8a4a}.flow .down em{color:var(--red2)}.flow .eq em{color:var(--steel)}
+.flow .arr{background:none;justify-content:center;color:var(--steel);padding:0;font-size:18px}
+.states{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+.stc{border:2px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;text-align:left;background:var(--bg);color:var(--ink);font:inherit}
+.stc[aria-pressed=true]{border-color:var(--red);box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 18%,transparent)}
+.stc h4{margin:0 0 4px;font-size:24px}
+.stc .big{font:800 36px/1 "Barlow Condensed";color:var(--red2)}
+.stc .s{font-size:13.5px;color:var(--soft)}
+.stdet{border:1px solid var(--line);border-radius:12px;padding:6px 18px 10px;background:var(--panel)}
+.stdet dl{display:grid;grid-template-columns:minmax(9em,14em) minmax(0,1fr);gap:0;margin:8px 0}
+.stdet dt,.stdet dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line)}
+.stdet dt{font-weight:600;padding-right:12px}
+.htl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px 0;margin:16px 0 8px}
+.htl div{position:relative;padding:28px 10px 0 0;border-top:4px solid var(--steel);font-size:14px}
+.htl div.hot{border-top-color:var(--red)}
+.htl div::before{content:"";position:absolute;top:-10px;left:0;width:14px;height:14px;border-radius:50%;background:var(--bg);border:4px solid var(--steel)}
+.htl div.hot::before{border-color:var(--red)}
+.htl b{display:block;font:700 18px "Barlow Condensed"}
+.htl small{display:block;color:var(--soft);font-size:12.5px;margin-top:4px}
+.ctog{display:flex;gap:6px;margin:0 0 8px}
+.ctog button{font:600 14px Barlow;min-height:36px;padding:4px 12px;border-radius:18px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ctog button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:14px 0}
+.gl div{border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.gl b{display:block;font:700 19px "Barlow Condensed";margin-bottom:2px}
+.refs p{position:relative;padding-right:90px}
+.copy{position:absolute;right:0;top:0;font:600 12.5px Barlow;padding:3px 10px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--soft);cursor:pointer;text-indent:0}
+.copy:hover{color:var(--ink);border-color:var(--steel)}
+.totop{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--red);color:#fff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.show{opacity:1;pointer-events:auto}
+.kbd{display:inline-block;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 6px;font-size:13px}
+body.present .hero{display:none}
+body.present .side,body.present footer,body.present .pager{display:none}
+body.present .wrap{grid-template-columns:minmax(0,1fr);max-width:1100px}
+body.present{font-size:19px}
+body.present h2{font-size:clamp(36px,4.4vw,52px)}
+body.present .lead{font-size:22px}
+.pbar{display:none;position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:24px;padding:6px 8px;gap:6px;align-items:center;z-index:12;font-size:14px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+body.present .pbar{display:flex}
+.pbar button{background:transparent;color:inherit;border:0;font:700 18px Barlow;min-width:40px;min-height:36px;cursor:pointer;border-radius:18px}
+.pbar button:hover{background:rgba(127,127,127,.25)}
+@media(max-width:700px){.versus,.states{grid-template-columns:minmax(0,1fr)}.stdet dl{grid-template-columns:minmax(0,1fr)}.stdet dt{border-bottom:0;padding-bottom:0}}
+@media print{.tools,.totop,.pbar,.copy,.prog,.ctog,.tabs{display:none!important}.tabp{display:block!important}.term::after{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#art">Saltar al contenido</a>
+<header class="hero">
+  <div class="top">
+    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="3"/><circle cx="16" cy="16" r="4" fill="#fff"/><path d="M16 2v8M16 22v8M2 16h8M22 16h8" stroke="#fff" stroke-width="3"/></svg>Senslife</div>
+    <div class="meta">Seminario de Negocios Internacionales III · FCA UNAM · Grupo 1746 · 2027-1</div>
+    <div class="tools">
+      <div class="search"><input id="q" type="search" placeholder="Buscar en la wiki" aria-label="Buscar en la wiki" autocomplete="off"></div>
+      <button class="tbtn" id="bPres" type="button" title="Modo presentación (tecla P)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Presentar</button>
+      <button class="tbtn" id="bTheme" type="button" title="Cambiar tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg><span id="themeL">Automático</span></button>
+      <button class="tbtn" id="bPrint" type="button" title="Imprimir o guardar como PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></svg>PDF</button>
+    </div>
+  </div>
+  <ul class="res" id="res" hidden></ul>
+  <div class="hgrid">
+    <div>
+      <h1>Robots en la línea, ¿personas fuera?</h1>
+      <p>Robots industriales y empleo en la fabricación de autopartes de Coahuila, Nuevo León y Guanajuato, 2018–2025.</p>
+    </div>
+    <svg class="scene" viewBox="0 0 800 330" role="img" aria-label="Carrocería de un auto en una banda transportadora con dos robots soldándola">
+      <defs>
+        <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9ced4"/></linearGradient>
+        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4048"/><stop offset="1" stop-color="#15171a"/></linearGradient>
+        <g id="robot"><rect x="-26" y="0" width="52" height="16" rx="4" fill="#15171a"/><circle cx="0" cy="22" r="13" fill="#ffd200"/><rect x="-9" y="22" width="18" height="78" rx="9" fill="#ffd200"/><circle cx="0" cy="100" r="11" fill="#15171a"/><rect x="-7" y="100" width="14" height="52" rx="7" fill="#e9b800"/><path d="M-8 150h16l-4 18h-8z" fill="#15171a"/></g>
+      </defs>
+      <rect x="0" y="8" width="800" height="14" fill="#15171a" opacity=".85"/>
+      <rect x="0" y="22" width="800" height="4" fill="#a91a14"/>
+      <g transform="translate(300 26)"><g class="arm"><use href="#robot"/><g class="spark"><circle cx="0" cy="176" r="5" fill="#fff"/><path d="M0 176l-16-10M0 176l14-14M0 176l18 4M0 176l-12 14" stroke="#ffd200" stroke-width="3" stroke-linecap="round"/></g></g></g>
+      <g transform="translate(520 26)"><g class="arm b"><use href="#robot"/><g class="spark"><circle cx="0" cy="176" r="5" fill="#fff"/><path d="M0 176l-16-10M0 176l14-14M0 176l18 4M0 176l-12 14" stroke="#ffd200" stroke-width="3" stroke-linecap="round"/></g></g></g>
+      <ellipse cx="400" cy="292" rx="330" ry="10" fill="#8f150f" opacity=".55"/>
+      <path d="M92 262 L118 222 Q170 190 262 184 L372 182 Q430 146 520 146 Q600 148 650 190 Q720 198 742 224 L748 262 Z" fill="url(#body)"/>
+      <path d="M392 186 Q440 160 508 158 L520 158 L520 188 Z M532 158 Q590 162 628 190 L532 190 Z" fill="url(#glass)"/>
+      <path d="M100 250 H740" stroke="#9aa3ad" stroke-width="3"/>
+      <path d="M420 192 V258" stroke="#9aa3ad" stroke-width="2"/>
+      <circle cx="226" cy="262" r="34" fill="#15171a"/><circle cx="226" cy="262" r="15" fill="#9aa3ad"/>
+      <circle cx="616" cy="262" r="34" fill="#15171a"/><circle cx="616" cy="262" r="15" fill="#9aa3ad"/>
+      <rect x="40" y="290" width="720" height="22" rx="11" fill="#15171a"/>
+      <g fill="#5b6470"><circle cx="70" cy="301" r="6"/><circle cx="170" cy="301" r="6"/><circle cx="270" cy="301" r="6"/><circle cx="370" cy="301" r="6"/><circle cx="470" cy="301" r="6"/><circle cx="570" cy="301" r="6"/><circle cx="670" cy="301" r="6"/><circle cx="730" cy="301" r="6"/></g>
+    </svg>
+  </div>
+</header>
+
+<nav class="rail" aria-label="Estaciones"><div class="prog" aria-hidden="true"><i id="progi"></i></div><div class="track" id="track"></div></nav>
+
+<div class="wrap">
+<aside class="side" aria-label="Índice">
+  <h4>Índice de la wiki</h4>
+  <div id="side"></div>
+  <div class="note">Usa <span class="kbd">←</span> <span class="kbd">→</span> para cambiar de estación y <span class="kbd">P</span> para presentar. Cifras de la EMIM en pesos corrientes.</div>
+</aside>
+<article id="art">
+
+<!-- ============ PORTADA ============ -->
+<section id="inicio" data-t="Inicio" data-s="Portada">
+  <div class="st">Portada</div>
+  <h2>¿Los robots hicieron más productiva a la industria de autopartes sin quitar empleos?</h2>
+  <p class="lead">Respuesta corta: no del todo. Entre 2019 y 2025 la producción por persona ocupada en autopartes subió 26.6% en pesos corrientes, pero el personal ocupado bajó 8.6%.</p>
+  <div class="figs">
+    <div><strong>−8.6%</strong><span>personal ocupado en autopartes (SCIAN 3363), 2019 a 2025</span></div>
+    <div><strong>+26.6%</strong><span>producción por persona ocupada, pesos corrientes, 2019 a 2025</span></div>
+    <div><strong>62</strong><span>robots por cada 10,000 trabajadores de la manufactura en México; Estados Unidos tiene 307</span></div>
+    <div><strong>41.4%</strong><span>de la producción nacional de autopartes sale de Coahuila, Guanajuato y Nuevo León (2024)</span></div>
+  </div>
+  <div class="qa">
+    <div><b>Pregunta principal</b>Entre 2018 y 2025, mientras aumentaba la instalación de robots industriales en la industria automotriz mexicana, ¿la fabricación de autopartes (SCIAN 3363) en Coahuila, Nuevo León y Guanajuato aumentó su producción por persona ocupada sin reducir el número de personas ocupadas?</div>
+    <div><b>Hipótesis</b>Creemos que la producción por persona ocupada creció más rápido que el empleo, pero que el empleo no bajó, porque los robots llegaron junto con inversión nueva y más producción por la relocalización (<span class="term" tabindex="0" data-g="Nearshoring">nearshoring</span>).</div>
+    <div><b>Preguntas secundarias</b>1. ¿Cómo cambiaron, año por año, el personal ocupado y el valor de la producción de autopartes según el INEGI? 2. ¿Cuántos robots se instalaron y qué empresas de autopartes de los tres estados anunciaron automatización?</div>
+  </div>
+  <h3>Lo que esperábamos y lo que pasó</h3>
+  <div class="versus">
+    <div><h4>Nuestra hipótesis</h4><div class="flow">
+      <span class="up">Llegan robots e inversión nueva <em>↑</em></span><span class="arr">↓</span>
+      <span class="up">Sube la producción <em>↑</em></span><span class="arr">↓</span>
+      <span class="up">Producción por persona <em>↑</em></span>
+      <span class="eq">Empleo <em>se mantiene</em></span></div></div>
+    <div class="real"><h4>Lo que muestran los datos, 2019 → 2025</h4><div class="flow">
+      <span class="eq">Robots instalados al año <em>4,500–5,900</em></span><span class="arr">↓</span>
+      <span class="up">Valor de la producción <em>+15.7%</em></span><span class="arr">↓</span>
+      <span class="up">Producción por persona <em>+26.6%</em></span>
+      <span class="down">Personal ocupado <em>−8.6%</em></span></div></div>
+  </div>
+  <p class="cap">Pesos corrientes. Fuentes: INEGI, EMIM rama 3363; IFR (2026).</p>
+  <div class="box ans"><p><b>Lo que encontramos.</b> La hipótesis se cumplió hasta 2023: el empleo estaba 0.7% arriba de 2019 y la producción por persona 9.7% arriba. En 2024 y 2025 el empleo cayó y la producción por persona subió porque se produjo más o menos lo mismo con menos gente. Las fuentes atribuyen esa caída a aranceles, recortes de armadoras y costos, no a los robots.</p></div>
+  <h3>El equipo</h3>
+  <div class="team">
+    <div><b>Erick Grajeda</b><span>Coordinación</span></div>
+    <div><b>Caleb Montiel</b><span>Evidencia</span></div>
+    <div><b>Jessica Valdivia</b><span>Datos</span></div>
+    <div><b>Ameyali Monroy</b><span>Datos</span></div>
+    <div><b>Fadel Vega</b><span>Contraargumento</span></div>
+    <div><b>Frida Elguea</b><span>Relatoría</span></div>
+  </div>
+  <p class="cap">Entrega: 1 de diciembre de 2026. Empieza el recorrido en la estación 1, usa el buscador o presiona <span class="kbd">P</span> para el modo presentación.</p>
+</section>
+
+<!-- ============ 1 INTRODUCCIÓN ============ -->
+<section id="introduccion" data-t="Introducción" data-s="Estación 1">
+  <div class="st">Estación 1</div>
+  <h2>Introducción</h2>
+  <p class="lead">México es el segundo país de América con más robots industriales en operación, y dos de cada tres robots nuevos que se instalan van a la industria automotriz. Esta investigación revisa qué pasó con la productividad y el empleo en la fabricación de autopartes mientras esos robots llegaban.</p>
+  <h3>Planteamiento del tema</h3>
+  <p>La fabricación de autopartes es la parte de la industria automotriz que más empleo genera en México. Las armadoras exigen a sus proveedores más volumen y más precisión, y la automatización es una de las respuestas. La pregunta es si los robots hacen más productivos a los trabajadores o si los sustituyen.</p>
+  <p>El tema importa para los negocios internacionales porque 87% de las autopartes producidas en México se exporta, y porque el nearshoring, el T-MEC y los aranceles de Estados Unidos deciden cuánta inversión llega a la región.</p>
+  <h3>Recorte</h3>
+  <div class="scroll"><table><thead><tr><th>Dónde</th><th>Cuándo</th><th>Quiénes</th></tr></thead><tbody><tr><td>Coahuila, Nuevo León y Guanajuato</td><td>2018–2025</td><td>Empresas de fabricación de autopartes (<span class="term" tabindex="0" data-g="SCIAN 3363">SCIAN 3363</span>) y sus trabajadores</td></tr></tbody></table></div>
+  <h3>Qué entendemos por «robot industrial»</h3>
+  <p>Una máquina reprogramable que mueve piezas o herramientas en tres o más ejes, según la norma ISO 8373 que usa la Federación Internacional de Robótica (IFR). Incluimos los robots colaborativos y dejamos fuera las máquinas de control numérico, las bandas transportadoras y la automatización por software.</p>
+  <h3>Fuentes y método</h3>
+  <p>Combinamos datos oficiales del INEGI (<span class="term" tabindex="0" data-g="EMIM">Encuesta Mensual de la Industria Manufacturera</span> y Censos Económicos), estadísticas de la IFR, estudios académicos y anuncios de empresas. El indicador central es la <span class="term" tabindex="0" data-g="Producción por persona ocupada">producción por persona ocupada</span>: el valor de la producción dividido entre el personal ocupado.</p>
+  <div class="box"><p><b>Límite principal:</b> la EMIM no publica una serie abierta de la rama 3363 por estado, así que los resultados anuales son nacionales. Para los tres estados usamos los Censos Económicos y los datos de la Industria Nacional de Autopartes (INA).</p></div>
+</section>
+
+<!-- ============ 2 ESTADO DEL ARTE ============ -->
+<section id="estado-del-arte" data-t="Estado del arte" data-s="Estación 2">
+  <div class="st">Estación 2</div>
+  <h2>Estado del arte: los robots elevan la productividad; el debate es qué pasa con el empleo</h2>
+  <p class="lead">Los estudios coinciden en que la automatización hace más productiva a la industria. Discuten si los empleos que desaparecen se compensan, y qué tan rápido.</p>
+  <div class="tabs" role="group" aria-label="Apartado" id="eda">
+    <button aria-pressed="true" data-v="a">Lo que se sabe</button><button aria-pressed="false" data-v="b">En qué discuten</button><button aria-pressed="false" data-v="c">El caso de México</button><button aria-pressed="false" data-v="d">Lo que falta</button>
+  </div>
+  <div class="tabp" data-v="a">
+    <h3>2.1 Robots y productividad</h3>
+    <p>Graetz y Michaels (2018) analizaron 17 países y 14 industrias entre 1993 y 2007. La densidad de robots aumentó más de 150%, impulsada por la baja de precios y la mejora tecnológica, y los robots aportaron cerca de 0.37 puntos porcentuales al crecimiento anual de la productividad laboral. También encontraron aumentos en la productividad total de los factores y en los salarios, y menores precios.</p>
+    <p>Minian y Martínez Monroy (2018) coinciden en que el desarrollo tecnológico eleva la productividad: además de ahorrar costos laborales, permite producir más, reducir errores, mejorar la calidad y aprovechar economías de escala.</p>
+    <p>El aumento de la productividad no implica una reducción proporcional del empleo: el efecto depende de qué actividades se automatizan, de si crece la producción y de la capacidad de las empresas para abrir nuevas actividades.</p>
+  </div>
+  <div class="tabp" data-v="b" hidden>
+    <h3>2.2 ¿Los robots quitan o crean empleos?</h3>
+    <div class="cmp">
+      <div><h4>Se compensa</h4><p>Graetz y Michaels (2018) no encontraron una reducción significativa de las horas trabajadas en total, aunque sí bajó la participación de los trabajadores poco calificados. Desde la visión neoclásica, la automatización baja costos y precios, sube la demanda y vuelve a crear empleo.</p></div>
+      <div class="hi"><h4>No siempre se compensa</h4><p>Acemoglu y Restrepo (2020) encontraron en Estados Unidos que un robot más por cada mil trabajadores redujo la razón empleo-población en 0.2 puntos y los salarios en 0.42%. Minian y Martínez Monroy (2018) advierten que la sustitución puede avanzar más rápido que la creación de nuevos puestos.</p></div>
+    </div>
+    <p>Las investigaciones no se contradicen del todo: muestran dimensiones distintas del mismo fenómeno. El efecto principal puede estar en la composición del empleo, con menos demanda de trabajadores poco calificados, y en cuánto tarda el mercado laboral en adaptarse.</p>
+  </div>
+  <div class="tabp" data-v="c" hidden>
+    <h3>2.3 Riesgo de automatización en la manufactura mexicana</h3>
+    <p>Con las probabilidades de Frey y Osborne (2013) y la ENOE del tercer trimestre de 2016, Minian y Martínez Monroy (2018) analizaron 702 ocupaciones. Cerca de 63% del empleo total y 64.5% del empleo manufacturero tenían riesgo alto de automatización.</p>
+    <div class="bars" id="riesgo"></div>
+    <p class="cap">Porcentaje de empleos manufactureros con riesgo alto de automatización, según la calificación del trabajador. Los de baja calificación son cerca de 58% del empleo manufacturero. Fuente: Minian y Martínez Monroy (2018).</p>
+    <p>Madera, muebles y vestido superan 85% de probabilidad de automatización, pero pesan poco en el empleo. Alimentos, equipo de transporte, vestido y productos metálicos concentran más de la mitad del empleo manufacturero; equipo de transporte y electrónica suman 17.8% del empleo y más de 60% de las exportaciones manufactureras.</p>
+    <p>El riesgo es técnico: no dice si las empresas automatizarán ni cuándo. En México, la mano de obra abundante y los salarios bajos pueden retrasar la sustitución, aunque la industria automotriz ya avanzó mucho.</p>
+  </div>
+  <div class="tabp" data-v="d" hidden>
+    <h3>2.4 Lo que falta por investigar</h3>
+    <ul class="plain">
+      <li>Graetz y Michaels estudian economías desarrolladas hasta 2007; falta saber qué pasa en países en desarrollo, con otros salarios y otra estructura industrial.</li>
+      <li>Minian y Martínez Monroy miden posibilidad técnica, no sustitución real: falta saber cuántos empleos se desplazan de verdad y a qué velocidad.</li>
+      <li>Falta saber si los nuevos puestos compensan los que desaparecen, qué habilidades se piden y si la capacitación alcanza.</li>
+      <li>Falta estudiar cómo se reparten los beneficios de la productividad entre empresas y trabajadores.</li>
+    </ul>
+    <div class="box"><p><b>Donde entra este trabajo:</b> revisamos qué pasó con la producción por trabajador y el empleo en la fabricación de autopartes entre 2018 y 2025, con foco en Coahuila, Nuevo León y Guanajuato.</p></div>
+  </div>
+</section>
+
+<!-- ============ 3 INNOVACIÓN ============ -->
+<section id="innovacion" data-t="La innovación" data-s="Estación 3">
+  <div class="st">Estación 3</div>
+  <h2>La innovación: robots industriales y colaborativos</h2>
+  <p class="lead">Una innovación es un producto o proceso nuevo o mejorado que difiere significativamente de los anteriores y que se ha puesto en uso (OECD y Eurostat, 2018, p. 20). El robot industrial es un caso claro de innovación de proceso.</p>
+  <h3>3.1 Qué es un robot industrial y qué es un cobot</h3>
+  <p>Para la IFR, un robot industrial es «un manipulador multipropósito, reprogramable y controlado automáticamente, programable en tres o más ejes», que puede estar fijo o sobre una plataforma móvil (IFR, s. f.; norma ISO 8373:2021). KUKA lo describe con dos partes: una estructura mecánica, por lo general un brazo de seis ejes, y una parte informática que traduce las señales de los motores en coordenadas y lo enlaza con el operador. Sus ventajas son la velocidad, la precisión constante y menos tiempo de control de calidad (KUKA, s. f.).</p>
+  <p>Los <span class="term" tabindex="0" data-g="Cobot">robots colaborativos</span> están diseñados para trabajar en colaboración directa con personas, y la IFR los trata como una subcategoría del robot industrial (IFR, 2020a). El término «cobot» une «colaboración» y «robot»; su rasgo distintivo es la interacción con los operarios (Pelegrí, 2020).</p>
+  <h4>Robot industrial o cobot: elige un criterio</h4>
+  <div class="tabs" role="group" aria-label="Criterio" id="crit"></div>
+  <div class="cmp" id="cmpbox"></div>
+  <h3>3.2 De dónde viene</h3>
+  <div class="tl">
+    <div><b>1954</b>George Devol solicita la primera patente de un robot industrial.</div>
+    <div><b>1956</b>Se funda Unimation, la empresa que lo comercializa.</div>
+    <div><b>1961</b>El robot Unimate empieza a trabajar en una fábrica de General Motors.</div>
+    <div><b>1986</b>Ford inaugura su planta de Hermosillo con 500 millones de dólares de inversión; antes de su ampliación de 2003–2005 tenía 70% de automatización (Sandoval Godoy y Wong-González, 2005).</div>
+    <div><b>2008</b>Universal Robots, de Dinamarca, vende en diciembre el primer cobot comercial, el UR5.</div>
+  </div>
+  <h3>3.3 Quién la produce</h3>
+  <p>Hoy dominan el mercado ABB (Suiza y Suecia), FANUC, Yaskawa, Kawasaki y Epson (Japón) y KUKA (Alemania); en conjunto controlan más de la mitad del mercado mundial (Daly, 2026; EVST, 2026c). No hay cifras públicas de su participación en México.</p>
+  <h3>3.4 Para qué se usan en las autopartes</h3>
+  <p>Soldadura, estampado, ensamble, paletizado y mecanizado son las tareas típicas (KUKA, s. f.). Los robots industriales convienen en lotes grandes y repetitivos; los cobots, en lotes variables y tareas junto a personas.</p>
+</section>
+
+<!-- ============ 4 CASO ============ -->
+<section id="caso" data-t="El caso" data-s="Estación 4">
+  <div class="st">Estación 4</div>
+  <h2>El caso: México instala muchos robots, pero a un ritmo irregular</h2>
+  <p class="lead">Entre 2019 y 2025 el país instaló de 4,500 a 5,900 robots al año, con dos de cada tres para la industria automotriz y tres años seguidos de baja desde 2023.</p>
+  <h3>4.1 Robots instalados en México por año</h3>
+  <div class="bars" id="robots"></div>
+  <p class="cap">Unidades instaladas. 2020 a 2022 no tienen total público; las cifras completas están en el informe World Robotics, que es de pago. Fuente: comunicados de la IFR (2020b, 2022, 2023, 2024, 2025, 2026).</p>
+  <p>En 2019, 62% de los robots fueron a la industria automotriz; en 2021 las instalaciones automotrices crecieron 92% y en 2022 sumaron 4,222 unidades, 66% del total. En 2024 fueron 3,500, 63%. La IFR atribuye la caída de 2025 a la incertidumbre comercial, que frenó inversiones (IFR, 2026).</p>
+  <h4>Qué tan automatizado está México: la <span class="term" tabindex="0" data-g="Densidad de robots">densidad de robots</span></h4>
+  <div class="bars" id="dens"></div>
+  <p class="cap">Robots por cada 10,000 trabajadores de la manufactura, 2024. Fuente: A3 (2026), con datos de la IFR.</p>
+  <p>México es el octavo país con más robots en operación, 59,300, pero cada trabajador mexicano opera con muchos menos robots que uno estadounidense. Solo unas 15,000 empresas, 0.28% del total, usan robótica avanzada, sobre todo medianas y grandes (A3, 2026).</p>
+  <h3>4.2 La industria de autopartes en los tres estados</h3>
+  <p>Elige un estado para ver su ficha.</p>
+  <div class="states" id="states" role="group" aria-label="Estados"></div>
+  <div class="stdet" id="stdet" aria-live="polite"></div>
+  <p class="cap">Fuentes: INA en Clúster Industrial (2025a) y Autocosmos (2024); INEGI (2025a, 2025b, 2025c); Turrubiartes (2024); anuncios del apartado 4.3; programas del capítulo 7.</p>
+  <div class="scroll"><table><thead><tr><th>Estado</th><th class="n">Producción 2023 (millones de dólares)</th><th class="n">Participación 2024</th><th class="n">Participación ene–jul 2025</th></tr></thead><tbody>
+    <tr><td>Coahuila</td><td class="n">18,452</td><td class="n">14.8%</td><td class="n">15.0%</td></tr>
+    <tr><td>Guanajuato</td><td class="n">15,918</td><td class="n">13.8%</td><td class="n">13.7%</td></tr>
+    <tr><td>Nuevo León</td><td class="n">14,800</td><td class="n">12.8%</td><td class="n">13.2%</td></tr>
+    <tr><td><b>Los tres estados</b></td><td class="n"><b>49,170</b></td><td class="n"><b>41.4%</b></td><td class="n"><b>41.9%</b></td></tr>
+  </tbody></table></div>
+  <p class="cap">Fuente: INA, citada en Autocosmos (2024), Clúster Industrial (2025a) y El Financiero (2025).</p>
+  <p>En el Bajío, por cada nuevo empleo dentro de las automotrices se originaron en promedio cinco empleos adicionales, 78% fuera de la manufactura (Campos Vázquez y Campos Ortiz, 2023). Pero de 88 empresas mexicanas de autopartes estudiadas, solo 3 son <span class="term" tabindex="0" data-g="Tier 1">proveedores de primer nivel</span> y cerca de 80% son proveedores simples (Lampón et al., 2018).</p>
+  <p>Según la INA, el sector tuvo en promedio 869,000 personas empleadas al mes entre 2019 y 2024, y 889,000 en mayo de 2024 (Clúster Industrial, 2024). En 2025 la producción bajó 2.21%, a 119,000 millones de dólares (Molina, 2026), y el sector perdió alrededor de 90,000 empleos en dos años, por aranceles, recortes de armadoras y costos; la nota no menciona a los robots (De Luna, 2026).</p>
+  <h3>4.3 Quién anunció automatización</h3>
+  <div class="tabs" role="group" aria-label="Estado" id="fil"></div>
+  <div class="cards" id="anun"></div>
+  <p class="cap">Son anuncios de las empresas o de los gobiernos, que tienden a destacar los empleos creados. Todas son filiales extranjeras y la automatización llega atada a un cliente: General Motors, Ford o Tesla.</p>
+  <h4>Inversión por cada empleo anunciado</h4>
+  <div class="bars" id="invemp"></div>
+  <p class="cap">Dólares invertidos por empleo nuevo. Los anuncios no separan cuánto fue a robots y cuánto a otras máquinas. Cálculo propio con los anuncios de la tabla.</p>
+  <h3>4.4 Toyota Guanajuato y Ford Hermosillo</h3>
+  <p>Carrillo et al. (2024) compararon dos plantas. En ninguna hubo despidos: los trabajadores cuyas tareas se automatizaron fueron reubicados y capacitados. La automatización hizo el trabajo más ligero y seguro y coincidió con más mujeres en las líneas.</p>
+  <div id="plantas"></div>
+  <p class="cap">Personal de cada planta, año inicial en gris y año final en rojo (pronóstico de la empresa). Toyota pasó de 127 a 347 robots entre 2021 y 2023; Ford mantuvo 941. Fuente: Carrillo et al. (2024), tabla 1.</p>
+  <div class="box"><p><b>Lo que aporta el caso:</b> los robots llegaron con más producción y sin despidos, pero cada nueva inversión automatizada crea menos puestos. Sanhua opera una línea entera con 8 personas, y Martinrea invirtió más de 1.6 millones de dólares por cada empleo nuevo. Además, son armadoras, no plantas de autopartes.</p></div>
+</section>
+
+<!-- ============ 5 RESULTADOS ============ -->
+<section id="resultados" data-t="Resultados" data-s="Estación 5">
+  <div class="st">Estación 5</div>
+  <h2>Resultados: la producción por persona subió, pero el empleo bajó</h2>
+  <p class="lead">Entre 2019 y 2025, el valor de la producción de autopartes subió 15.7% y el personal ocupado bajó 8.6%; por eso la producción por persona subió 26.6%, en pesos corrientes.</p>
+  <h3>5.1 Fuente y cálculo</h3>
+  <p>Usamos las 96 observaciones mensuales de la Encuesta Mensual de la Industria Manufacturera (EMIM, serie 2018) para la rama 3363, de enero de 2018 a diciembre de 2025 (INEGI, s. f.-a). El personal ocupado es el promedio mensual de cada año; el valor de la producción es la suma de los 12 meses (valor de ventas de los productos elaborados); la producción por persona es la división de ambos.</p>
+  <h3>5.2 a 5.4 Personal, producción y producción por persona</h3>
+  <div class="chart">
+    <div class="ctog" id="ctog" role="group" aria-label="Vista de la gráfica"><button aria-pressed="true" data-m="idx">Índice 2019 = 100</button><button aria-pressed="false" data-m="emp">Personal ocupado</button><button aria-pressed="false" data-m="pp">Producción por persona</button></div>
+    <div class="legend" id="leg"><span style="--c:var(--steel)">Personal ocupado</span><span style="--c:var(--blue)">Valor de la producción</span><span style="--c:var(--red)">Producción por persona</span></div>
+    <svg id="idx" viewBox="0 0 640 300" role="img" aria-label="Índices 2019 = 100 de personal ocupado, valor de la producción y producción por persona, 2018 a 2025"></svg>
+    <p class="cap" id="ccap">Índice 2019 = 100, pesos corrientes. Franjas: pandemia (2020) y aranceles y recortes (2025). Fuente: INEGI, EMIM, rama 3363; cálculo propio.</p>
+  </div>
+  <div class="scroll"><table id="emim"><thead><tr><th>Año</th><th class="n">Personal ocupado</th><th class="n">Var.</th><th class="n">Producción (mdp)</th><th class="n">Var.</th><th class="n">Por persona (pesos)</th><th class="n">Var.</th></tr></thead><tbody></tbody></table></div>
+  <p class="cap">mdp: millones de pesos corrientes. Personal ocupado: promedio mensual. Fuente: INEGI (s. f.-a), EMIM serie 2018, rama 3363, consultada el 27 de noviembre de 2026; cifras definitivas hasta diciembre de 2025.</p>
+  <ul class="plain">
+    <li><b>Personal ocupado:</b> llegó a su máximo en 2023 con 712,261 personas, 0.7% arriba de 2019. Después bajó a 697,274 en 2024 y a 646,739 en 2025, 8.6% menos que en 2019.</li>
+    <li><b>Valor de la producción:</b> cayó 9.1% en 2020, se recuperó en 2021 y 2022 y llegó a 1.32 billones de pesos en 2025, 15.7% más que en 2019.</li>
+    <li><b>Producción por persona:</b> pasó de 1.62 millones de pesos en 2019 a 2.05 millones en 2025. El salto de 2025 (+10.0%) viene sobre todo de la caída del empleo (−7.3%), no de más producción (+2.0%).</li>
+  </ul>
+  <h3>5.5 Los tres estados</h3>
+  <p>La EMIM no publica la rama 3363 por estado. Los Censos Económicos sí muestran cuánto pesan las autopartes en el <span class="term" tabindex="0" data-g="Valor agregado censal bruto">valor agregado</span> de la industria de cada estado:</p>
+  <div id="peso"></div>
+  <p class="cap">Gris: 2018; rojo: 2023. Fuente: INEGI (2025a, 2025b, 2025c), Censos Económicos 2024.</p>
+  <h3>Qué pasaba alrededor</h3>
+  <p>Los datos no se mueven solos: estos son los hechos que el equipo encontró en cada año.</p>
+  <div class="htl" id="htl"></div>
+  <p class="cap">Rojo: hechos que presionaron el empleo. Fuentes: IFR (2020b, 2022, 2026); INEGI (s. f.-a); DOF (2025); Sandler, Travis &amp; Rosenberg (2025); Cámara de Diputados (2026); Ostos (2026); De Luna (2026).</p>
+  <h3>5.6 Limitaciones de los datos</h3>
+  <ul class="plain">
+    <li><b>2020 fue atípico</b> por la pandemia; por eso la comparación central es 2019 contra 2024–2025.</li>
+    <li><b>La serie es nacional.</b> Los tres estados producen 41.4% de las autopartes, así que la serie nacional los refleja en buena parte, pero no permite separar a cada uno.</li>
+    <li><b><span class="term" tabindex="0" data-g="Pesos corrientes">Pesos corrientes</span>.</b> Los precios al consumidor subieron más de 40% entre julio de 2018 y noviembre de 2025 (el INPC pasó de 100 a 142.6; INEGI, 2025d). Si los precios de las autopartes subieron algo parecido, la producción real por persona habría crecido mucho menos de 26.6%, o nada. Medida en dólares, la INA reporta que 2025 cerró por debajo de 2023 y 2024.</li>
+    <li><b>Otras mediciones dan niveles distintos.</b> La INA reporta unos 869,000 empleos y las Cuentas Nacionales 782,000 puestos en 2022 (INEGI, 2024); la EMIM cubre a menos personas, pero las tres muestran la misma caída reciente.</li>
+  </ul>
+  <div class="box ans"><p><b>¿Subió la producción por persona sin que bajara el empleo?</b> No. La producción por persona subió entre 2019 y 2024–2025, pero el personal ocupado bajó en 2024 (−1.4% frente a 2019) y en 2025 (−8.6%).</p></div>
+</section>
+
+<!-- ============ 6 OBJECIONES ============ -->
+<section id="objeciones" data-t="Objeciones" data-s="Estación 6">
+  <div class="st">Estación 6</div>
+  <h2>Objeciones: lo que debilita nuestra hipótesis</h2>
+  <p class="lead">Aunque el empleo hubiera aguantado, eso no probaría que los robots no destruyen empleos: la inversión nueva pudo compensar las pérdidas. Y los datos de 2024–2025 ya muestran que el empleo bajó.</p>
+  <h3>6.1 La evidencia en contra</h3>
+  <ol class="steps">
+    <li><b>Desplazamiento neto.</b> Acemoglu y Restrepo (2020) encontraron que, en Estados Unidos, un robot más por cada mil trabajadores redujo la razón empleo-población en 0.2 puntos y los salarios en 0.42%. Si algo así ocurre en los tres estados, quedaría oculto en los promedios mientras abren plantas nuevas.</li>
+    <li><b>Automatización en el extranjero.</b> Artuc et al. (2019) encontraron que, entre 2004 y 2014, la automatización en Estados Unidos redujo el crecimiento de las exportaciones por trabajador de México y bajó el empleo donde las ocupaciones eran más automatizables, aunque no el empleo manufacturero asalariado total, que subió en otras zonas.</li>
+    <li><b>Recortes en la región.</b> Tras el recorte de cerca de 3,000 trabajadores de General Motors en el sureste de Coahuila, la CTM preguntó si la nueva tecnología recuperaría esos empleos (Guardiola, 2026). Coahuila tiene 28.1% de trabajadores en riesgo alto de automatización, la proporción más alta del país (OCDE, citada en Turrubiartes, 2024).</li>
+    <li><b>El rebote de la pandemia.</b> Parte del salto de la producción por persona puede deberse a plantas que volvieron a su ritmo tras la pandemia y la escasez de chips: en la EMIM, el valor de la producción creció 10.5% en 2021 y 11.3% en 2022.</li>
+    <li><b>Los propios datos.</b> La EMIM muestra que el empleo bajó 8.6% entre 2019 y 2025 mientras subía la producción por persona: justo lo contrario de lo que plantea la hipótesis.</li>
+  </ol>
+  <h3>6.2 La automatización en Estados Unidos y su efecto en México</h3>
+  <p>Es la conexión con los negocios internacionales: si las armadoras de Estados Unidos automatizan, la ventaja de México por costo laboral pesa menos, y las líneas más fáciles de automatizar son las más expuestas (Artuc et al., 2019). Los aranceles de 25% y las revisiones anuales del T-MEC desde 2027 agregan incertidumbre.</p>
+  <h3>6.3 Lo que no podemos demostrar</h3>
+  <div class="cmp">
+    <div><h4>Robots o nearshoring</h4><p>Si una planta recorta 200 operadores por robotizarse y enfrente abre otra que contrata 250, el saldo es +50. Solo vemos que la inversión compensó o no.</p></div>
+    <div><h4>Sin contrafactual</h4><p>No sabemos cuántos empleos se habrían creado sin automatizar: las plazas que nunca se abrieron no aparecen en los datos.</p></div>
+    <div><h4>Promedios</h4><p>Los datos mezclan multinacionales muy robotizadas con talleres manuales; el crecimiento de unos puede ocultar los recortes de otros.</p></div>
+    <div><h4>Causa de 2024–2025</h4><p>En esos años bajaron a la vez los robots instalados y el empleo; la causa común puede ser la demanda, no una causa entre sí.</p></div>
+  </div>
+  <h3>6.4 Datos que nos faltaron</h3>
+  <ul class="plain">
+    <li>Inventario de robots por estado y municipio: la IFR solo publica cifras nacionales.</li>
+    <li>La EMIM de la rama 3363 por estado y un índice de precios al productor de la rama para pasar a pesos constantes.</li>
+    <li>Microdatos por planta del INEGI para cruzar inversión en maquinaria, horas trabajadas y uso de la capacidad.</li>
+    <li>Desglose por ocupación en el IMSS para ver si se cambiaron operadores por técnicos.</li>
+  </ul>
+</section>
+
+<!-- ============ 7 RECOMENDACIÓN ============ -->
+<section id="recomendacion" data-t="Recomendación" data-s="Estación 7">
+  <div class="st">Estación 7</div>
+  <h2>Qué le conviene a una empresa: automatizar para crecer, no para recortar</h2>
+  <p class="lead">A una empresa de autopartes de la región le conviene combinar: automatizar por etapas las tareas repetitivas, pesadas o críticas para la calidad y, al mismo tiempo, formar técnicos con su propio personal.</p>
+  <h3>7.1 Ventajas de automatizar</h3>
+  <div class="cards">
+    <div class="card"><h4>Productividad y calidad</h4><p>Los robots elevan la productividad sin reducir de forma significativa el empleo total (Graetz y Michaels, 2018), y su precisión reduce el tiempo de control de calidad (KUKA, s. f.).</p></div>
+    <div class="card"><h4>Ganar contratos</h4><p>En los anuncios del caso, la automatización llegó atada a un cliente: Martinrea para GM, Nidec para Ford, Sanhua para Tesla.</p></div>
+    <div class="card"><h4>Cubrir vacantes</h4><p>Nuevo León demanda más de 41,000 técnicos al año y las escuelas gradúan cerca de 5,600 (Sánchez, 2026); 81% de los empleadores automotrices tiene problemas para contratar (Ramírez, 2026).</p></div>
+    <div class="card"><h4>Jornada de 40 horas</h4><p>La jornada máxima bajará de 48 a 40 horas en 2030 sin bajar salarios (Cámara de Diputados, 2026): el costo por hora sube hasta 20% (48 ÷ 40; cálculo propio).</p></div>
+    <div class="card"><h4>Incentivos</h4><p>El Plan México permite deducir de inmediato el activo fijo nuevo y 25% adicional del aumento en capacitación (DOF, 2025). Con <span class="term" tabindex="0" data-g="IMMEX">IMMEX</span> se importa maquinaria temporalmente sin impuesto general de importación (Garrigues, s. f.).</p></div>
+    <div class="card"><h4>Trabajo más seguro</h4><p>En Toyota y Ford la automatización hizo el trabajo más ligero y seguro, sin despidos (Carrillo et al., 2024).</p></div>
+  </div>
+  <h3>7.2 Costos y riesgos</h3>
+  <div class="scroll"><table><thead><tr><th>Concepto</th><th>Robot industrial</th><th>Cobot</th></tr></thead><tbody>
+    <tr><td>Brazo solo (USD)</td><td>25,000 a 180,000; la mayoría, 30,000 a 80,000</td><td>25,000 a 60,000</td></tr>
+    <tr><td>Sistema o celda completa (USD)</td><td>80,000 a 400,000</td><td>40,000 a 150,000</td></tr>
+    <tr><td>Mantenimiento anual (USD)</td><td>Sin dato en la fuente</td><td>2,000 a 8,000</td></tr>
+    <tr><td>Recuperación según proveedores</td><td>24 a 36 meses</td><td>12 a 18 meses (EVST); 6 a 8 meses según Universal Robots</td></tr>
+  </tbody></table></div>
+  <p class="cap">Fuente: EVST (2026a, 2026b) y Universal Robots (2020). Son cifras de un distribuidor y de un fabricante; se usan como referencia.</p>
+  <h4>Calculadora: ¿en cuánto tiempo se paga un cobot con salarios mexicanos?</h4>
+  <div class="calc">
+    <div class="ctl">
+      <label for="edo">Estado</label>
+      <select id="edo"><option value="11728">Coahuila · 216,625 pesos al año por trabajador</option><option value="12172">Nuevo León · 224,823 pesos al año</option><option value="10189">Guanajuato · 188,192 pesos al año</option></select>
+      <label for="cost">Costo del sistema: <span id="costv"></span></label>
+      <input id="cost" type="range" min="40000" max="150000" step="5000" value="70000">
+      <label>Turnos que cubre el cobot</label>
+      <div class="seg" id="turn"><button class="btn" data-t="1">1 turno</button><button class="btn" data-t="2">2 turnos</button><button class="btn" data-t="3">3 turnos</button></div>
+      <p class="cap">Supuestos: remuneración media manufacturera de 2023 por estado, que incluye prestaciones y cuotas (INEGI, 2025a, 2025b, 2025c); 18.47 pesos por dólar (TV Azteca Jalisco, 2026); mantenimiento de 5,000 dólares al año; el cobot hace las tareas de un trabajador por turno.</p>
+    </div>
+    <div class="dial" aria-live="polite">
+      <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M20 110 A80 80 0 0 1 180 110" fill="none" stroke="#5b6470" stroke-width="14" stroke-linecap="round"/><path id="arc" d="M20 110 A80 80 0 0 1 180 110" fill="none" stroke="#d7261e" stroke-width="14" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100"/><line id="ndl" x1="100" y1="110" x2="100" y2="44" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="100" cy="110" r="8" fill="currentColor"/><text x="18" y="120" font-size="10" fill="currentColor">0</text><text x="160" y="120" font-size="10" fill="currentColor">15+ años</text></svg>
+      <div class="big" id="yrs"></div>
+      <div class="sm" id="yrsn"></div>
+    </div>
+  </div>
+  <p>Con un sistema de 70,000 dólares, el cobot se paga en 3.6 a 4.6 años a dos turnos y en 2.2 a 2.7 años a tres turnos; a un turno tarda de 10 a 14 años. Con salarios mexicanos, el ahorro en sueldos casi nunca justifica un robot por sí solo: se justifica cuando suma calidad, contratos, vacantes que no se cubren o la jornada más corta.</p>
+  <ul class="plain">
+    <li><b>Demanda y comercio.</b> Un robot es un costo fijo. Estados Unidos impuso aranceles de 25% a autos y autopartes, con exención para las piezas que cumplen el T-MEC (Sandler, Travis &amp; Rosenberg, 2025), y el <span class="term" tabindex="0" data-g="T-MEC">T-MEC</span> tendrá revisiones anuales; la siguiente, el 1 de julio de 2027 (Ostos, 2026).</li>
+    <li><b>Laboral y social.</b> Automatizar sin crecer carga el ajuste sobre los trabajadores (Acemoglu y Restrepo, 2020) y puede traer conflictos, como mostró la reacción a los recortes de GM en Coahuila (Guardiola, 2026).</li>
+    <li><b>Talento.</b> Un robot sin técnicos se detiene: en Nuevo León contratar un técnico toma 60 días, y hasta 80 en empresas pequeñas (Ramírez, 2026).</li>
+    <li><b>Menos empleo.</b> La automatización puede reducir el empleo contratando menos en lugar de despedir (Carrillo et al., 2024).</li>
+  </ul>
+  <h3>7.3 Personal calificado y capacitación</h3>
+  <div class="cards">
+    <div class="card"><h4>Nuevo León</h4><p>En 2025 cada empresa industrial tuvo 25 vacantes técnicas en promedio, el doble que en 2023, y tardó 61 días en cubrirlas (Vázquez, 2026). En el <span class="term" tabindex="0" data-g="Modelo dual">modelo dual</span>, cerca de 6 de cada 10 estudiantes son contratados, con salarios iniciales 17% a 25% más altos (Sánchez, 2026). KUKA abrió en Apodaca un centro para probar celdas robóticas antes de comprar (Clúster Industrial, 2026b).</p></div>
+    <div class="card"><h4>Coahuila</h4><p>La Secretaría del Trabajo plantea capacitación, certificación y vinculación ante la automatización y la electromovilidad, sin cifras de alcance publicadas (Mexico Industry, 2026). Es el estado con más riesgo de automatización.</p></div>
+    <div class="card"><h4>Guanajuato</h4><p>El IECA de Salamanca ofrece un diplomado de 128 horas en PLC, robots industriales, cobots y visión artificial (Mexico Industry, 2024). BécaT, con Honda, graduó a 274 operadores con 152 horas, 80% prácticas (García López, 2026). El Programa Nacional de Desarrollo de Proveedores incorporó a 55 pymes (Hernández Figueroa, 2025).</p></div>
+  </div>
+  <h3>7.4 Recomendación</h3>
+  <div class="scroll"><table><thead><tr><th>Situación de la planta</th><th>Qué le conviene</th><th>Por qué</th></tr></thead><tbody>
+    <tr><td>Contrato nuevo, alto volumen, 2 o 3 turnos</td><td>Robot industrial en soldadura, estampado o paletizado, y contratar técnicos</td><td>El volumen paga la celda y el cliente exige precisión</td></tr>
+    <tr><td>Lotes variables, tareas pesadas, vacantes sin cubrir</td><td>Uno o dos cobots junto a los operadores, y capacitarlos</td><td>Inversión menor, sin jaulas, programación sencilla</td></tr>
+    <tr><td>Proveedor pequeño, un turno, sin contrato</td><td>No automatizar aún: mejorar procesos y capacitar</td><td>A un turno, un cobot de 70,000 dólares tarda de 10 a 14 años en pagarse</td></tr>
+    <tr><td>Demanda a la baja</td><td>Posponer la compra; reubicar, no despedir</td><td>Un robot es costo fijo y despedir eleva el riesgo laboral</td></tr>
+  </tbody></table></div>
+  <ol class="steps">
+    <li><b>Diagnóstico, 0 a 6 meses.</b> Elegir dos o tres tareas repetitivas o con más defectos, medir indicadores, revisar incentivos (Plan México e IMMEX) y acordar con los trabajadores que no habrá despidos.</li>
+    <li><b>Piloto, 6 a 18 meses.</b> Un cobot en una tarea y dos o tres operadores capacitados como técnicos, por ejemplo con el IECA o el modelo dual.</li>
+    <li><b>Escalar, 18 a 36 meses.</b> Ampliar solo si mejoraron los indicadores y hay contratos que aseguren el volumen.</li>
+  </ol>
+  <div class="box"><p><b>Por qué la versión prudente.</b> La EMIM muestra que en 2025 el empleo de la rama cayó 7.3% mientras la producción subía apenas 2.0%. En ese entorno, conviene automatizar solo con contratos firmados y dar prioridad a la capacitación. El indicador para medir el éxito es el mismo de nuestra pregunta: que la producción por persona suba sin que baje el personal.</p></div>
+</section>
+
+<!-- ============ 8 CONCLUSIONES ============ -->
+<section id="conclusiones" data-t="Conclusiones" data-s="Estación 8">
+  <div class="st">Estación 8</div>
+  <h2>Conclusiones: la hipótesis se cumplió hasta 2023</h2>
+  <p class="lead">La producción por persona ocupada sí aumentó, pero no sin reducir el personal: en 2024 y 2025 el empleo cayó.</p>
+  <h3>8.1 Respuesta a la pregunta</h3>
+  <p>Entre 2019 y 2025, México instaló entre 4,500 y 5,900 robots industriales por año, y entre 62% y 66% fueron a la industria automotriz. En ese periodo, la fabricación de autopartes aumentó su producción por persona ocupada de 1.62 a 2.05 millones de pesos corrientes (+26.6%), pero el personal ocupado bajó de 707,478 a 646,739 personas (−8.6%). La respuesta es no: la productividad subió con menos personas.</p>
+  <h3>8.2 ¿Se confirmó o se cayó la hipótesis?</h3>
+  <p>Se cumplió hasta 2023: el empleo estaba 0.7% arriba de 2019 y la producción por persona 9.7% arriba, y en las plantas estudiadas los robots llegaron con ampliaciones y sin despidos (Carrillo et al., 2024). Se cayó en 2024–2025: el empleo bajó y la producción por persona subió porque se produjo casi lo mismo con menos gente, no porque los robots hicieran más productivos a los mismos trabajadores.</p>
+  <p>Las fuentes atribuyen la caída a aranceles, recortes de armadoras y costos, no a los robots (De Luna, 2026). La inversión nueva compensó mientras hubo demanda. Mientras la producción crece, la región se parece más a Graetz y Michaels (2018) que a Acemoglu y Restrepo (2020), pero cada inversión automatizada crea menos empleos que antes.</p>
+  <div class="box"><p><b>Dos cautelas.</b> Es una asociación, no una causa: no podemos separar el efecto de los robots del nearshoring y del rebote de la pandemia. Y las cifras están en pesos corrientes: en pesos constantes el aumento de la producción por persona sería menor.</p></div>
+  <h3>8.3 Preguntas abiertas</h3>
+  <ol class="steps">
+    <li>¿Cuántos robots hay en cada estado y municipio?</li>
+    <li>¿Qué parte del aumento de productividad se debe a los robots y cuál al nearshoring o al rebote de la pandemia?</li>
+    <li>¿La automatización cambia operadores por técnicos y amplía la brecha salarial?</li>
+    <li>¿Cómo cambiarán el cálculo la jornada de 40 horas y las revisiones del T-MEC?</li>
+  </ol>
+</section>
+
+<!-- ============ GLOSARIO ============ -->
+<section id="glosario" data-t="Glosario" data-s="Consulta">
+  <div class="st">Consulta rápida</div>
+  <h2>Glosario</h2>
+  <p class="lead">Los términos que más se repiten en la wiki. En el texto, las palabras subrayadas con puntos muestran su definición al pasar el cursor o al tocarlas.</p>
+  <div class="gl" id="gl"></div>
+</section>
+
+<!-- ============ REFERENCIAS ============ -->
+<section id="referencias" data-t="Referencias" data-s="Taller">
+  <div class="st">Taller de fuentes</div>
+  <h2>Referencias</h2>
+  <p class="lead">Lista completa en APA 7, en orden alfabético.</p>
+  <div class="refs">
+    <p>Acemoglu, D. y Restrepo, P. (2020). Robots and jobs: Evidence from US labor markets. <i>Journal of Political Economy, 128</i>(6), 2188–2244. https://doi.org/10.1086/705716</p>
+    <p>Artuc, E., Christiaensen, L. y Winkler, H. (2019). <i>Does automation in rich countries hurt developing ones? Evidence from the U.S. and Mexico</i> (Policy Research Working Paper No. 8741). Banco Mundial. https://doi.org/10.1596/1813-9450-8741</p>
+    <p>Association for Advancing Automation. (2026). <i>The rise of automation in Mexico: Digital transformation redefines emerging industries</i>. https://www.automate.org/robotics/industry-insights/the-rise-of-automation-in-mexico-digital-transformation-redefines-emerging-industries</p>
+    <p>Autocosmos. (2024, 7 de marzo). <i>78.5% de la producción de autopartes en México se concentra en la región norte y bajío durante 2023</i>. https://noticias.autocosmos.com.mx/2024/03/07/785-de-la-produccion-de-autopartes-en-mexico-se-concentra-en-la-region-norte-y-bajio-durante-2023</p>
+    <p>Cámara de Diputados. (2026). <i>Decreto por el que se reforma el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de jornada laboral</i> [Publicado en el DOF el 3 de marzo de 2026]. https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_279_03mar26.doc</p>
+    <p>Campos Vázquez, R. M. y Campos Ortiz, G. A. (2023). Impacto de la industria automotriz en el desarrollo del Bajío en México. <i>Problemas del Desarrollo, 54</i>(213), 31–71. https://doi.org/10.22201/iiec.20078951e.2023.213.69963</p>
+    <p>Carrillo, J., Martínez Martínez, A., López Millán, O. y Díaz Muro, M. (2024). ¿Cuánto impacta la automatización en el empleo automotriz? En A. Covarrubias V., J. Carrillo y C. Ruiz Durán (Coords.), <i>La IAM en la transición: Entre las nuevas movilidades, el T-MEC, la trampa del ingreso medio y el nearshoring</i> (pp. 247–273). Fundación Friedrich Ebert en México. https://collections.fes.de/download/pdf/1885862.pdf</p>
+    <p>Clúster Industrial. (2024, 6 de agosto). <i>México supera los 11 mil MDD de producción mensual de autopartes: INA</i>. https://clusterindustrial.com.mx/mexico-supera-los-11-mil-mdd-de-produccion-mensual-de-autopartes-ina/</p>
+    <p>Clúster Industrial. (2025a). <i>INA: producción de autopartes en México alcanzó más de 121 mil MDD en 2024</i>. https://clusterindustrial.com.mx/ina-produccion-de-autopartes-en-mexico-alcanzo-mas-de-121-mil-mdd-en-2024/</p>
+    <p>Clúster Industrial. (2025b, 8 de mayo). <i>ATECS anuncia inversión de 11 MDD en León; producirán autopartes para autos eléctricos</i>. https://clusterindustrial.com.mx/atecs-anuncia-inversion-de-11-mdd-en-leon-produciran-autopartes-para-autos-electricos/</p>
+    <p>Clúster Industrial. (2026a, 30 de septiembre). <i>Martinrea invierte 50 MDD y suma prensa de 3,000 toneladas para ampliar su capacidad en Silao</i>. https://clusterindustrial.com.mx/martinrea-invierte-50-mdd-y-suma-prensa-de-3-000-toneladas-para-ampliar-su-capacidad-en-silao/</p>
+    <p>Clúster Industrial. (2026b, 15 de octubre). <i>KUKA Robotics invierte un millón de dólares en centro tecnológico en Nuevo León</i>. https://clusterindustrial.com.mx/kuka-robotics-invierte-un-millon-de-dolares-en-centro-tecnologico-en-nuevo-leon/</p>
+    <p>Crónica. (2026, 1 de octubre). <i>Guanajuato fortalece inversión industrial y transparencia durante gobierno de Libia Dennise</i>. https://www.cronica.com.mx/estados/2026/10/01/guanajuato-fortalece-inversion-industrial-y-transparencia-durante-gobierno-de-libia-dennise/</p>
+    <p>Daly, L. (2026, 15 de junio). <i>The largest robotics companies in the world</i>. The Motley Fool. https://www.fool.com/research/largest-robotics-companies/</p>
+    <p>De Luna, T. (2026, 3 de septiembre). Autopartes mexicanas pierden 90,000 empleos. <i>Expansión</i>. https://expansion.mx/empresas/2026/09/03/autopartes-mexicanas-pierden-90-000-empleos</p>
+    <p>Diario Oficial de la Federación. (2025, 21 de enero). <i>Decreto por el que se otorgan estímulos fiscales para apoyar la estrategia nacional denominada «Plan México», para fomentar nuevas inversiones, que incentiven programas de capacitación dual e impulsen la innovación</i>. https://dof.gob.mx/nota_detalle.php?codigo=5747410&amp;fecha=21/01/2025</p>
+    <p>El Financiero. (2025, 21 de octubre). <i>Suma 9,074 mdd producción de autopartes de NL</i>. https://www.elfinanciero.com.mx/monterrey/2025/10/21/suma-9074-mdd-produccion-de-autopartes-de-nl/</p>
+    <p>EVST. (2026a). <i>¿Cuánto cuesta un robot industrial? Guía (2026)</i>. https://www.evsint.com/es/how-much-does-an-industrial-robot-cost-pricing-guide-2026/</p>
+    <p>EVST. (2026b, 1 de abril). <i>¿Cuánto cuesta un cobot? Guía completa de precios para 2026</i>. https://www.evsint.com/es/how-much-does-a-cobot-cost-pricing-guide-2026/</p>
+    <p>EVST. (2026c, 29 de mayo). <i>Los 10 principales fabricantes de robots industriales por cuota de mercado</i>. https://www.evsint.com/es/top-industrial-robot-manufacturers/</p>
+    <p>Frey, C. B. y Osborne, M. A. (2013). <i>The future of employment: How susceptible are jobs to computerisation?</i> Oxford Martin School, University of Oxford.</p>
+    <p>Futuro Eléctrico. (2026, 22 de noviembre). <i>Historia de la robótica: de los autómatas antiguos a los humanoides de 2026</i>. https://futuroelectrico.com/historia-de-la-robotica/</p>
+    <p>García López, M. (2026, 30 de enero). Honda y Gobierno de Guanajuato gradúan a 274 operadores en ensamble automotriz. <i>Clúster Industrial</i>. https://clusterindustrial.com.mx/honda-y-gobierno-de-guanajuato-graduan-a-274-operadores-en-ensamble-automotriz/</p>
+    <p>Garrigues. (s. f.). <i>México: guía esencial del régimen IMMEX y otros programas complementarios de impulso a la manufactura</i>. https://www.garrigues.com/es_ES/noticia/mexico-guia-esencial-regimen-immex-otros-programas-complementarios-impulso-manufactura</p>
+    <p>Graetz, G. y Michaels, G. (2018). Robots at work. <i>The Review of Economics and Statistics, 100</i>(5), 753–768. https://doi.org/10.1162/rest_a_00754</p>
+    <p>Guardiola, M. (2026, 16 de mayo). Automatización amenaza empleos en industria automotriz de Coahuila tras recorte de personal. <i>Uno TV</i>. https://www.unotv.com/estados/coahuila/automatizacion-amenaza-empleos-en-industria-automotriz-de-coahuila-tras-recorte-de-personal/</p>
+    <p>Hernández Figueroa, M. (2025, 12 de agosto). Pymes de Guanajuato se integran al programa nacional de proveeduría automotriz. <i>Líder Empresarial</i>. https://www.liderempresarial.com/pymes-guanajuato-programa-nacional-proveeduria-industria-automotriz/</p>
+    <p>Instituto Nacional de Estadística y Geografía. (s. f.-a). <i>Encuesta Mensual de la Industria Manufacturera (EMIM), serie 2018</i> [Conjunto de datos]. Recuperado el 27 de noviembre de 2026 de https://www.inegi.org.mx/app/tabulados/pxwebv2/pxweb/es/EMIM/EMIM/EMIM_NACIONAL_0.px/</p>
+    <p>Instituto Nacional de Estadística y Geografía. (s. f.-b). <i>Preguntas frecuentes</i> [Portal del informante]. https://www.inegi.org.mx/app/informante/FAQ.aspx</p>
+    <p>Instituto Nacional de Estadística y Geografía. (2024). <i>Conociendo la industria automotriz</i> (Colección de estudios sectoriales y regionales). https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463918233.pdf</p>
+    <p>Instituto Nacional de Estadística y Geografía. (2025a). <i>Censos Económicos 2024. Resultados definitivos: Coahuila de Zaragoza</i>. https://www.inegi.org.mx/contenidos/programas/ce/2024/doc/mcoah_ce24.pdf</p>
+    <p>Instituto Nacional de Estadística y Geografía. (2025b). <i>Censos Económicos 2024. Resultados definitivos: Guanajuato</i>. https://www.inegi.org.mx/contenidos/programas/ce/2024/doc/mgto_ce24.pdf</p>
+    <p>Instituto Nacional de Estadística y Geografía. (2025c). <i>Censos Económicos 2024. Resultados definitivos: Nuevo León</i>. https://www.inegi.org.mx/contenidos/programas/ce/2024/doc/mnl_ce24.pdf</p>
+    <p>Instituto Nacional de Estadística y Geografía. (2025d). <i>Índice Nacional de Precios al Consumidor: noviembre de 2025</i> [Boletín]. https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/inpc/inpc_2q2025_12.pdf</p>
+    <p>International Federation of Robotics. (s. f.). <i>Industrial robots</i>. https://ifr.org/industrial-robots</p>
+    <p>International Federation of Robotics. (2020a). <i>Demystifying collaborative industrial robots</i> (actualización de diciembre de 2020). https://www.automate-uk.com/media/4jmhne5p/ifrdemystifyingcollaborativerobotsupdatev03dec2020.pdf</p>
+    <p>International Federation of Robotics. (2020b). <i>Record 2.7 million robots work in factories around the globe</i> [Comunicado de prensa]. https://ifr.org/ifr-press-releases/news/record-2.7-million-robots-work-in-factories-around-the-globe</p>
+    <p>International Federation of Robotics. (2022, 13 de octubre). <i>US robot installations exceeding pre-pandemic level</i> [Comunicado de prensa]. Business Wire. https://www.businesswire.com/news/home/20221013005313/en/US-Robot-Installations-Exceeding-Pre-Pandemic-Level---International-Federation-of-Robotics-reports</p>
+    <p>International Federation of Robotics. (2023). <i>Robot sales in North American manufacturing up 12 percent</i> [Comunicado de prensa]. https://ifr.org/ifr-press-releases/news/robot-sales-in-north-american-manufacturing-up-12-percent</p>
+    <p>International Federation of Robotics. (2024, 30 de abril). <i>U.S. companies invest heavily in robots: IFR preliminary results</i> [Comunicado de prensa]. https://ifr.org/ifr-press-releases/news/u.s-companies-invest-heavily-in-robots</p>
+    <p>International Federation of Robotics. (2025, 25 de septiembre). <i>U.S. lags China in factory robot deployment by 5 to 1 ratio</i> [Comunicado de prensa]. https://ifr.org/downloads/press_docs/2025-09-25-IFR_press_release_Americas_in_English.pdf</p>
+    <p>International Federation of Robotics. (2026, 24 de septiembre). <i>Five million robots now operate in factories globally</i> [Comunicado de prensa]. https://ifr.org/ifr-press-releases/news/robotics-market-value</p>
+    <p>KUKA. (s. f.). <i>Robot industrial: ¿Cómo funciona?</i> https://www.kuka.com/es-es/knowledge/es-bueno-saberlo-robots-industriales</p>
+    <p>Lampón, J. F., Cabanelas, P. y Delgado Guzmán, J. A. (2018). Claves en la evolución de México dentro de la cadena de valor global de la industria de autopartes. El caso del Bajío. <i>El Trimestre Económico, 85</i>(339), 483–514. https://doi.org/10.20430/ete.v85i339.259</p>
+    <p>Mares, M. (2026, 4 de agosto). Nidec Mobility México desarrolla tecnología propia para automatizar la fabricación de componentes automotrices. <i>Mexico Industry</i>. https://mexicoindustry.com/noticia/nidec-mobility-mexico-desarrolla-tecnologia-propia-para-automatizar-la-fabricacion-de-componentes-automotrices</p>
+    <p>Mendez, L. (2022, 13 de octubre). Sodecia anuncia ampliación de su planta en Coahuila; implementarán nuevas tecnologías. <i>Mexico Industry</i>. https://mexicoindustry.com/noticia/sodecia-anuncia-ampliacion-de-su-planta-en-coahuila-implementaran-nuevas-tecnologias</p>
+    <p>Mexico Industry. (2023, 5 de enero). <i>Noah Itech invierte 100 mdd para su primera fábrica en México; producirá equipos de automatización en Nuevo León</i>. https://mexicoindustry.com/noticia/noah-itech-invierte-100-mdd-para-su-primera-fabrica-en-mexico-producira-equipos-de-automatizacion-en-nuevo-leon</p>
+    <p>Mexico Industry. (2024, 13 de noviembre). <i>IECA capacitará a personal de Guanajuato en automatización</i>. https://mexicoindustry.com/noticia/ieca-capacitara-a-personal-de-guanajuato-en-automatizacion</p>
+    <p>Mexico Industry. (2026, 22 de septiembre). <i>IA y automatización cambian el empleo: Coahuila apuesta por capacitar talento especializado</i>. https://mexicoindustry.com/noticia/ia-y-automatizacion-cambian-el-empleo-coahuila-apuesta-por-capacitar-talento-especializado</p>
+    <p>Minian, I. y Martínez Monroy, Á. (2018). El impacto de las nuevas tecnologías en el empleo en México. <i>Problemas del Desarrollo, 49</i>(195), 27–53. https://doi.org/10.22201/iiec.20078951e.2018.195.64001</p>
+    <p>Molina, I. (2026, 9 de marzo). Industria de autopartes en México cerró 2025 con producción de 119,000 millones de dólares. <i>Mexico Industry</i>. https://mexicoindustry.com/noticia/industria-de-autopartes-en-mexico-cerro-2025-con-produccion-de-119-000-millones-de-dolares-2</p>
+    <p>OECD y Eurostat. (2018). <i>Oslo Manual 2018: Guidelines for collecting, reporting and using data on innovation</i> (4.ª ed.). OECD Publishing. https://doi.org/10.1787/9789264304604-en</p>
+    <p>Ostos, M. (2026, 18 de noviembre). México y EE. UU. mantienen negociación del T-MEC; ¿qué falta resolver antes de julio de 2027? <i>Uno TV</i>. https://www.unotv.com/negocios/mexico-y-ee-uu-mantienen-negociacion-del-t-mec-que-falta-resolver-antes-de-julio-de-2027/</p>
+    <p>Pelegrí, J. (2020, 4 de septiembre). <i>Beneficios de los cobots</i>. Universal Robots. https://www.universal-robots.com/es/blog/beneficios-de-los-cobots/</p>
+    <p>Ramírez, S. (2026, 4 de noviembre). Nuevo León necesita 40,000 técnicos, pero empresas tardan hasta 80 días en contratarlos. <i>Expansión</i>. https://expansion.mx/tecnologia/2026/11/04/nuevo-leon-necesita-40-000-tecnicos-simmit-norte-expansion</p>
+    <p>Sánchez, L. (2026, 31 de marzo). Caintra y gobierno de Nuevo León buscan cerrar brecha de talento técnico. <i>Mexico Industry</i>. https://mexicoindustry.com/noticia/caintra-y-gobierno-de-nuevo-leon-buscan-cerrar-brecha-de-talento-tecnico</p>
+    <p>Sandler, Travis &amp; Rosenberg. (2025). <i>Más detalles sobre aranceles a automóviles y autopartes</i>. STR Trade Report. https://www.strtrade.com/trade-news-resources/trade-report-en-espanol/mas-detalles-sobre-aranceles-a-automoviles-y-autopartes</p>
+    <p>Sandoval Godoy, S. A. y Wong-González, P. (2005). Especialización regional, integración de proveedores e impactos locales. El nuevo proyecto de expansión de Ford-Hermosillo. <i>Región y Sociedad, 17</i>(33), 3–32. https://www.redalyc.org/pdf/102/10203301.pdf</p>
+    <p>Servicio de Administración Tributaria. (s. f.). <i>Guía de llenado de los estímulos fiscales del Decreto Plan México</i>. https://wwwnp.sat.gob.mx/minisitio/DeclaracionAnual/Personas/documentos/GuiaLlenado_PlanMexico.pdf</p>
+    <p>Solís, A. (2025, 3 de diciembre). Lista de zonas de México donde el aumento del salario mínimo 2026 será de MXN$440. <i>Bloomberg Línea</i>. https://www.bloomberglinea.com/latinoamerica/mexico/lista-de-zonas-de-mexico-donde-el-aumento-del-salario-minimo-2026-sera-de-mxn440/</p>
+    <p>Turrubiartes, J. (2024, 6 de diciembre). La era de los robots: top de estados de México donde la IA podría quitar más empleos, según la OCDE. <i>Uno TV</i>. https://www.unotv.com/ciencia-y-tecnologia/top-de-estados-de-mexico-donde-la-ia-podria-quitar-mas-empleos-segun-la-ocde/</p>
+    <p>TV Azteca Jalisco. (2026, 18 de noviembre). <i>¿Peso mexicano gana terreno? El dólar retrocede hoy miércoles 18 de noviembre</i>. https://www.aztecajalisco.com/noticias-jalisco-local/subio-o-bajo-el-dolar-este-es-su-precio-en-mexico-y-jalisco-hoy-miercoles-18-de-noviembre/</p>
+    <p>Universal Robots. (2020, 14 de enero). <i>Universal Robots makes January National Cobot Awareness Month</i>. https://www.universal-robots.com/news-and-media/news-center/universal-robots-makes-january-national-cobot-awareness-month/</p>
+    <p>Universal Robots. (s. f.). <i>Retorno de inversión en robótica</i>. https://www.universal-robots.com/mx/blog/retorno-de-inversion-en-robotica/</p>
+    <p>Vanguardia. (2023, 20 de octubre). <i>Se afianza la robotización en sector automotriz de Coahuila: producirán con sólo 8 personas radiador para Tesla</i>. https://vanguardia.com.mx/dinero/se-afianza-la-robotizacion-en-sector-automotriz-de-coahuila-produciran-con-solo-8-personas-radiador-para-tesla-YA9673607</p>
+    <p>Vázquez, K. (2026, 5 de febrero). Industria de Nuevo León requiere más técnicos y abre vacantes para jóvenes: CAINTRA. <i>Mexico Industry</i>. https://mexicoindustry.com/noticia/industria-de-nuevo-leon-requiere-mas-tecnicos-y-abre-vacantes-para-jovenes-caintra</p>
+  </div>
+</section>
+
+<div class="pager" id="pager"></div>
+</article>
+</div>
+
+<button class="totop" id="toTop" type="button" aria-label="Volver arriba">↑</button>
+<div class="pbar" id="pbar" role="toolbar" aria-label="Presentación"><button type="button" id="pPrev" aria-label="Anterior">←</button><span id="pPos"></span><button type="button" id="pNext" aria-label="Siguiente">→</button><button type="button" id="pExit" aria-label="Salir de la presentación">✕</button></div>
+<footer><div><span><b>Senslife</b> · Erick Grajeda, Caleb Montiel, Jessica Valdivia, Ameyali Monroy, Fadel Vega y Frida Elguea</span><span>Seminario de Negocios Internacionales III · Facultad de Contaduría y Administración, UNAM · 2026</span></div></footer>
+
+<script>
+(function(){
+const S=[...document.querySelectorAll('article section')];
+const ids=S.map(s=>s.id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf=n=>n.toLocaleString('es-MX');
+
+// Navegación
+const track=document.getElementById('track'),side=document.getElementById('side'),pager=document.getElementById('pager');
+track.innerHTML=S.map(s=>`<a href="#${s.id}"><b>${esc(s.dataset.s)}</b>${esc(s.dataset.t)}</a>`).join('');
+side.innerHTML=S.map(s=>`<a href="#${s.id}">${esc(s.dataset.t)}</a>`).join('');
+function go(){
+  const h=location.hash.slice(1);const id=ids.includes(h)?h:'inicio';const i=ids.indexOf(id);
+  S.forEach(s=>s.classList.toggle('on',s.id===id));
+  for(const a of document.querySelectorAll('.track a,.side a')){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+  const cur=track.querySelector('[aria-current]');if(cur)cur.scrollIntoView({block:'nearest',inline:'center'});
+  const p=S[i-1],n=S[i+1];
+  pager.innerHTML=(p?`<a href="#${p.id}">← ${esc(p.dataset.t)}</a>`:'<span></span>')+(n?`<a href="#${n.id}">${esc(n.dataset.t)} →</a>`:'');
+  if(h&&ids.includes(h))document.getElementById('art').scrollIntoView({block:'start'});
+}
+addEventListener('hashchange',go);go();
+
+// Barras
+function bars(el,rows,max,fmt){document.getElementById(el).innerHTML=rows.map(r=>`<div class="row"><span>${esc(r[0])}</span><div class="b"><i class="${r[2]||''}" style="width:${r[1]==null?0:Math.max(2,r[1]/max*100)}%"></i></div><span class="v">${r[1]==null?'Sin dato':fmt(r[1])}</span></div>`).join('')}
+bars('robots',[['2019',4562],['2020',null],['2021',null],['2022',null],['2023',5868],['2024',5600],['2025',5200,'q']],6000,n=>(n===5200?'< ':'')+nf(n));
+bars('dens',[['Estados Unidos',307,'q'],['Canadá',241,'q'],['México',62]],320,n=>n);
+bars('riesgo',[['Calificación baja',70],['Calificación media',66],['Calificación alta',40,'q']],100,n=>n+'%');
+bars('invemp',[['Martinrea',1666667],['Sodecia',180000,'q'],['ATECS',84615,'q']],1700000,n=>nf(Math.round(n/1000)*1000)+' USD');
+
+// Gráficas de pesas
+function dumb(el,rows,max,fmt){document.getElementById(el).innerHTML=rows.map(r=>{const a=r[1]/max*100,b=r[2]/max*100;return `<div class="dr"><b>${esc(r[0])}</b><div class="dl"><div class="ln" style="left:${Math.min(a,b)}%;width:${Math.abs(b-a)}%"></div><span class="pt" style="left:${a}%"></span><span class="pt b" style="left:${b}%"></span><span class="lb" style="left:${a}%">${fmt(r[1])}</span><span class="lb b" style="left:${b}%;top:${Math.abs(b-a)<12?'22px':'-4px'}">${fmt(r[2])}</span></div></div>`}).join('')}
+dumb('plantas',[['Toyota Guanajuato',2233,2717],['Ford Hermosillo',2870,4370]],4800,nf);
+dumb('peso',[['Coahuila',19.5,17.0],['Guanajuato',14.6,12.1],['Nuevo León',5.5,6.9]],22,n=>n.toFixed(1)+'%');
+
+// Pestañas del estado del arte
+const eda=document.getElementById('eda');
+eda.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of eda.children)x.setAttribute('aria-pressed',x===b);for(const p of document.querySelectorAll('#estado-del-arte .tabp'))p.hidden=p.dataset.v!==b.dataset.v});
+
+// Robot industrial vs cobot
+const C=[['Espacio de trabajo','Aislado con vallas o jaulas de seguridad.','Comparte el espacio con el personal operativo.'],['Velocidad y carga','Altas velocidades y cargas muy pesadas.','Limita su velocidad y su carga por el contacto con personas.'],['Programación','Compleja, a cargo de técnicos o ingenieros especializados.','Sencilla: el propio operador puede iniciar las tareas compartidas.'],['Tipo de producción','Lotes masivos, fijos y muy repetitivos.','Volúmenes menores, lotes personalizados o tareas variables.']];
+const crit=document.getElementById('crit'),cb=document.getElementById('cmpbox');
+crit.innerHTML=C.map((c,i)=>`<button aria-pressed="${i===0}" data-i="${i}">${esc(c[0])}</button>`).join('');
+function showC(i){cb.innerHTML=`<div><h4>Robot industrial</h4><p>${esc(C[i][1])}</p></div><div class="hi"><h4>Robot colaborativo</h4><p>${esc(C[i][2])}</p></div>`;for(const x of crit.children)x.setAttribute('aria-pressed',x.dataset.i==i)}
+crit.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showC(+b.dataset.i)});showC(0);
+
+// Anuncios
+const A=[
+ ['Sep. 2026','Martinrea','Canadá','Guanajuato','Silao','50 millones de dólares en una prensa de 3,000 toneladas y celdas robóticas de ensamble para programas de General Motors.','30 empleos nuevos en una planta de 596 trabajadores','Clúster Industrial (2026a); Crónica (2026)'],
+ ['Ago. 2026','Nidec Mobility','Japón','Guanajuato','Silao','Una línea con 86% de automatización y robots colaborativos; piezas para Ford.','La empresa dice que no busca sustituir trabajadores, sino quitarles tareas repetitivas o pesadas','Mares (2026)'],
+ ['May. 2025','ATECS','Japón','Guanajuato','León','11 millones de dólares en piezas de plástico para autos eléctricos e híbridos, con automatización avanzada.','130 empleos nuevos; opera desde 2026','Clúster Industrial (2025b)'],
+ ['Oct. 2023','Sanhua Automotive','China','Coahuila','Ramos Arizpe','Línea totalmente robotizada, con maquinaria de Shanghái, para un radiador destinado a Tesla.','La línea opera con solo 8 personas: especialistas, ingenieros y técnicos','Vanguardia (2023)'],
+ ['Oct. 2022','Sodecia','Portugal','Coahuila','Ramos Arizpe','Ampliación de 36 millones de dólares con automatización y estampado en caliente.','200 empleos nuevos, que triplicarían la plantilla','Mendez (2022)'],
+ ['Oct. 2026','KUKA','Alemania','Nuevo León','Apodaca','Primer centro de innovación de KUKA en México, con una inversión de un millón de dólares y celdas robóticas para probar antes de comprar.','Es proveedor de robots, no planta de autopartes','Clúster Industrial (2026b)'],
+ ['Ene. 2023','Noah Itech','sin dato en la fuente','Nuevo León','Santa Catarina','Fábrica de 100 millones de dólares para producir sistemas automatizados, con General Motors entre sus clientes.','Es proveedor de automatización, no planta de autopartes','Mexico Industry (2023)']];
+const fil=document.getElementById('fil'),an=document.getElementById('anun');
+const E=['Todos','Coahuila','Guanajuato','Nuevo León'];
+fil.innerHTML=E.map((e,i)=>`<button aria-pressed="${i===0}" data-e="${esc(e)}">${esc(e)}</button>`).join('');
+function showA(e){an.innerHTML=A.filter(a=>e==='Todos'||a[3]===e).map(a=>`<div class="card"><div class="d">${esc(a[0])} · ${esc(a[4])}, ${esc(a[3])}</div><h4>${esc(a[1])}</h4><div class="d">Origen: ${esc(a[2])}</div><p style="margin:8px 0 0">${esc(a[5])}</p><div class="e"><b>Empleo:</b> ${esc(a[6])}</div><div class="d" style="margin-top:6px">Fuente: ${esc(a[7])}</div></div>`).join('');for(const x of fil.children)x.setAttribute('aria-pressed',x.dataset.e===e)}
+fil.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showA(b.dataset.e)});showA('Todos');
+
+// EMIM: tabla e índices
+const D=[[2018,695707,1126337.63],[2019,707478,1143293.56],[2020,684947,1039389.63],[2021,678479,1148227.18],[2022,689396,1277420.70],[2023,712261,1262671.81],[2024,697274,1296720.45],[2025,646739,1323027.67]];
+const tb=document.querySelector('#emim tbody');let prev=null;
+const vcell=v=>v==null?'<td class="n">—</td>':`<td class="n${v<0?' neg':''}">${(v>0?'+':'')+v.toFixed(2)}%</td>`;
+tb.innerHTML=D.map(([y,e,v])=>{const pp=v*1e6/e;const r=`<tr><td>${y}</td><td class="n">${nf(e)}</td>${vcell(prev?(e/prev[0]-1)*100:null)}<td class="n">${nf(Math.round(v))}</td>${vcell(prev?(v/prev[1]-1)*100:null)}<td class="n">${nf(Math.round(pp))}</td>${vcell(prev?(pp/prev[2]-1)*100:null)}</tr>`;prev=[e,v,pp];return r}).join('');
+const svg=document.getElementById('idx'),leg=document.getElementById('leg'),ccap=document.getElementById('ccap');
+function drawChart(mode){
+  const b=D[1],bpp=b[2]/b[1];const W=640,H=300,L=58,R=74,T=26,B=34;
+  let ser,lo,hi,step,fmt,names;
+  if(mode==='idx'){ser=[['var(--steel)',D.map(d=>d[1]/b[1]*100)],['var(--blue)',D.map(d=>d[2]/b[2]*100)],['var(--red)',D.map(d=>(d[2]/d[1])/bpp*100)]];lo=85;hi=130;step=10;fmt=v=>v.toFixed(1);names=['Personal','Valor','Por persona'];
+    leg.style.display='';ccap.textContent='Índice 2019 = 100, pesos corrientes. Franjas: pandemia (2020) y aranceles y recortes (2025). Fuente: INEGI, EMIM, rama 3363; cálculo propio.'}
+  else if(mode==='emp'){ser=[['var(--steel)',D.map(d=>d[1]/1000)]];lo=600;hi=740;step=20;fmt=v=>Math.round(v)+' mil';names=['Personal ocupado'];
+    leg.style.display='none';ccap.textContent='Personal ocupado promedio, miles de personas. El eje no empieza en cero. Fuente: INEGI, EMIM, rama 3363.'}
+  else{ser=[['var(--red)',D.map(d=>d[2]/d[1])]];lo=1.4;hi=2.2;step=.2;fmt=v=>v.toFixed(2)+' M';names=['Producción por persona'];
+    leg.style.display='none';ccap.textContent='Producción por persona ocupada, millones de pesos corrientes al año. El eje no empieza en cero. Fuente: INEGI, EMIM, rama 3363; cálculo propio.'}
+  const x=i=>L+i*(W-L-R)/(D.length-1),y=v=>T+(hi-v)/(hi-lo)*(H-T-B);
+  const band=(i,lab)=>`<rect x="${x(i)-22}" y="${T-14}" width="44" height="${H-T-B+14}" fill="var(--red)" opacity=".08"/><text x="${x(i)}" y="${T-4}" font-size="11" text-anchor="middle" fill="var(--red2)">${lab}</text>`;
+  let g=band(2,'Pandemia')+band(7,'Aranceles');
+  for(let v=lo;v<=hi+1e-9;v+=step){g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" font-size="12" text-anchor="end" fill="var(--soft)">${mode==='pp'?v.toFixed(1):Math.round(v)}</text>`}
+  if(mode==='idx')g+=`<line x1="${L}" x2="${W-R}" y1="${y(100)}" y2="${y(100)}" stroke="var(--ink)" stroke-dasharray="4 4" opacity=".5"/>`;
+  D.forEach((d,i)=>{g+=`<text x="${x(i)}" y="${H-12}" font-size="12" text-anchor="middle" fill="var(--soft)">${d[0]}</text>`});
+  ser.forEach(([c,vals],k)=>{g+=`<polyline fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round" points="${vals.map((v,i)=>x(i)+','+y(v)).join(' ')}"/>`;vals.forEach((v,i)=>{g+=`<circle cx="${x(i)}" cy="${y(v)}" r="${mode==='idx'?3.5:5}" fill="${c}"><title>${names[k]} ${D[i][0]}: ${fmt(v)}</title></circle>`;if(mode!=='idx')g+=`<text x="${x(i)}" y="${y(v)-10}" font-size="11.5" text-anchor="middle" fill="var(--ink)">${mode==='emp'?Math.round(v):v.toFixed(2)}</text>`});
+    if(mode==='idx'){const last=vals[vals.length-1];g+=`<text x="${x(D.length-1)+8}" y="${y(last)+4}" font-size="13" font-weight="600" fill="${c}">${last.toFixed(1)}</text>`}});
+  if(mode!=='pp'){const v=mode==='idx'?D[5][1]/b[1]*100:D[5][1]/1000;g+=`<text x="${x(5)}" y="${y(v)+(mode==='idx'?22:-22)}" font-size="11.5" text-anchor="middle" fill="var(--soft)">máximo de empleo</text>`}
+  svg.innerHTML=g;
+}
+drawChart('idx');
+const ctog=document.getElementById('ctog');
+ctog.addEventListener('click',e=>{const bt=e.target.closest('button');if(!bt)return;for(const x of ctog.children)x.setAttribute('aria-pressed',x===bt);drawChart(bt.dataset.m)});
+
+// Calculadora
+const edo=document.getElementById('edo'),cost=document.getElementById('cost'),turn=document.getElementById('turn');
+let T=2;
+function calc(){const sal=+edo.value,c=+cost.value,net=sal*T-5000;const yv=net>0?c/net:Infinity;
+  document.getElementById('costv').textContent=nf(c)+' dólares';
+  document.getElementById('yrs').textContent=isFinite(yv)?yv.toFixed(1)+' años':'No se paga';
+  document.getElementById('yrsn').textContent=`Ahorro neto: ${nf(Math.round(net))} dólares al año a ${T} ${T>1?'turnos':'turno'}`;
+  const f=Math.min(1,(isFinite(yv)?yv:15)/15);document.getElementById('arc').setAttribute('stroke-dasharray',`${f*100} 100`);
+  const ang=Math.PI*(1-f),nx=100+66*Math.cos(ang),ny=110-66*Math.sin(ang);const nd=document.getElementById('ndl');nd.setAttribute('x2',nx.toFixed(1));nd.setAttribute('y2',ny.toFixed(1));
+  for(const btn of turn.children)btn.setAttribute('aria-pressed',+btn.dataset.t===T)}
+edo.addEventListener('change',calc);cost.addEventListener('input',calc);
+turn.addEventListener('click',e=>{const b=e.target.closest('button');if(b){T=+b.dataset.t;calc()}});
+calc();
+
+// Comparador de estados
+const ST={
+ 'Coahuila':{p:'14.8%',s:'de la producción nacional de autopartes (2024)',rows:[['Producción 2023','18,452 millones de dólares, el primer lugar del país'],['Peso de las autopartes en su industria','19.5% del valor agregado en 2018 y 17.0% en 2023'],['Remuneración media manufacturera, 2023','216,625 pesos al año'],['Riesgo alto de automatización','28.1% de los trabajadores, el más alto del país (OCDE)'],['Anuncios de automatización','Sanhua (línea robotizada con 8 personas) y Sodecia, en Ramos Arizpe'],['Alertas','Recorte de cerca de 3,000 trabajadores de General Motors en el sureste del estado (2026)'],['Capacitación','Secretaría del Trabajo: capacitación, certificación y vinculación']]},
+ 'Guanajuato':{p:'13.8%',s:'de la producción nacional de autopartes (2024)',rows:[['Producción 2023','15,918 millones de dólares'],['Peso de las autopartes en su industria','14.6% del valor agregado en 2018 y 12.1% en 2023'],['Remuneración media manufacturera, 2023','188,192 pesos al año, la más baja de los tres'],['Anuncios de automatización','Martinrea y Nidec en Silao; ATECS en León'],['Caso de estudio','Toyota en Apaseo el Grande: de 127 a 347 robots y de 2,233 a 2,717 personas (2021–2023)'],['Capacitación','Diplomado del IECA en robótica y cobots; BécaT con Honda; Programa Nacional de Desarrollo de Proveedores']]},
+ 'Nuevo León':{p:'12.8%',s:'de la producción nacional de autopartes (2024), con 6.22% de crecimiento',rows:[['Producción 2023','14,800 millones de dólares'],['Peso de las autopartes en su industria','5.5% del valor agregado en 2018 y 6.9% en 2023, el único que subió'],['Remuneración media manufacturera, 2023','224,823 pesos al año, la más alta de los tres'],['Anuncios de automatización','Proveedores de automatización: KUKA en Apodaca y Noah Itech en Santa Catarina'],['Talento','Demanda de más de 41,000 técnicos al año frente a cerca de 5,600 egresados'],['Capacitación','Modelo dual con Caintra: 6 de cada 10 estudiantes son contratados']]}};
+const stW=document.getElementById('states'),stD=document.getElementById('stdet');
+stW.innerHTML=Object.entries(ST).map(([k,v],i)=>`<button class="stc" type="button" aria-pressed="${i===0}" data-k="${esc(k)}"><h4>${esc(k)}</h4><div class="big">${esc(v.p)}</div><div class="s">${esc(v.s)}</div></button>`).join('');
+function showS(k){stD.innerHTML=`<dl>${ST[k].rows.map(r=>`<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>`;for(const b of stW.children)b.setAttribute('aria-pressed',b.dataset.k===k)}
+stW.addEventListener('click',e=>{const b=e.target.closest('.stc');if(b)showS(b.dataset.k)});showS('Coahuila');
+
+// Línea de tiempo de contexto
+const H=[['2018','Arranca la serie de la EMIM: 695,707 personas en autopartes.','',0],['2019','Las instalaciones de robots caen 20%, a 4,562; 62% va a la industria automotriz.','IFR',1],['2020','Pandemia: el valor de la producción cae 9.1% y el empleo 3.2%.','EMIM',1],['2021','Escasez de chips; las instalaciones de robots automotrices crecen 92%.','IFR',0],['2022','La producción se recupera (+11.3%); 4,222 robots automotrices, 66% del total.','EMIM · IFR',0],['2023','Máximo de empleo del periodo: 712,261 personas.','EMIM',0],['2024','El empleo empieza a bajar (−2.1%); se instalan 5,600 robots.','EMIM · IFR',0],['2025','Plan México (enero); aranceles de 25% de Estados Unidos; el empleo cae 7.3%.','DOF · STR · EMIM',1],['2026','Reforma de 40 horas (marzo); sin extensión del T-MEC (julio); ~90,000 empleos perdidos en dos años.','Cámara · Uno TV · Expansión',1]];
+document.getElementById('htl').innerHTML=H.map(h=>`<div class="${h[3]?'hot':''}"><b>${esc(h[0])}</b>${esc(h[1])}${h[2]?`<small>${esc(h[2])}</small>`:''}</div>`).join('');
+
+// Glosario y términos
+const G={
+ 'SCIAN 3363':'Rama del Sistema de Clasificación Industrial de América del Norte: fabricación de partes para vehículos automotores. Es la industria que estudiamos.',
+ 'EMIM':'Encuesta Mensual de la Industria Manufacturera del INEGI. Da cada mes el personal ocupado y el valor de la producción por rama. Usamos la serie 2018.',
+ 'Producción por persona ocupada':'Valor de la producción dividido entre el personal ocupado. Es nuestra medida de productividad.',
+ 'Cobot':'Robot colaborativo: diseñado para trabajar junto a personas, sin jaulas, más lento y fácil de programar. La IFR lo considera un tipo de robot industrial.',
+ 'Densidad de robots':'Robots industriales en operación por cada 10,000 trabajadores de la manufactura. Sirve para comparar países.',
+ 'Tier 1':'Proveedor de primer nivel: vende directamente a la armadora. Los Tier 2 y Tier 3 le venden a otros proveedores.',
+ 'Pesos corrientes':'Valores sin descontar la inflación. Para comparar años en términos reales hay que pasarlos a pesos constantes con un índice de precios.',
+ 'IMMEX':'Programa de la Industria Manufacturera, Maquiladora y de Servicios de Exportación: permite importar temporalmente insumos y maquinaria para exportar sin pagar ciertos impuestos.',
+ 'T-MEC':'Tratado entre México, Estados Unidos y Canadá. Sus reglas de origen deciden qué autopartes evitan aranceles en Estados Unidos.',
+ 'Valor agregado censal bruto':'Lo que una actividad añade al valor de los insumos que usa, según los Censos Económicos. Indica su peso en la economía de un estado.',
+ 'Nearshoring':'Relocalización de producción a un país cercano al mercado final; en este caso, empresas que se instalan en México para venderle a Estados Unidos.',
+ 'Modelo dual':'Formación técnica en la que el estudiante alterna la escuela con prácticas pagadas en una empresa.'};
+document.getElementById('gl').innerHTML=Object.keys(G).sort((a,b)=>a.localeCompare(b,'es')).map(k=>`<div><b>${esc(k)}</b>${esc(G[k])}</div>`).join('');
+for(const t of document.querySelectorAll('.term')){const d=G[t.dataset.g];if(d){t.dataset.tip=d;t.setAttribute('aria-label',t.textContent+': '+d)}}
+
+// Copiar referencia APA
+for(const p of document.querySelectorAll('.refs p')){const b=document.createElement('button');b.className='copy';b.type='button';b.textContent='Copiar';b.addEventListener('click',async()=>{const txt=p.textContent.replace(/Copiar$|¡Copiada!$/,'').trim();try{await navigator.clipboard.writeText(txt);b.textContent='¡Copiada!'}catch(e){b.textContent='Selecciona y copia'}setTimeout(()=>b.textContent='Copiar',1800)});p.appendChild(b)}
+
+// Progreso, teclado, presentación, tema, imprimir, volver arriba
+const progi=document.getElementById('progi'),pPos=document.getElementById('pPos');
+function upd(){const h=location.hash.slice(1);const i=Math.max(0,ids.indexOf(ids.includes(h)?h:'inicio'));progi.style.width=((i)/(ids.length-1)*100)+'%';pPos.textContent=(i+1)+' / '+ids.length}
+addEventListener('hashchange',upd);upd();
+function step(d){const h=location.hash.slice(1);const i=Math.max(0,ids.indexOf(ids.includes(h)?h:'inicio'));const n=Math.min(ids.length-1,Math.max(0,i+d));if(n!==i){location.hash=ids[n];scrollTo({top:document.body.classList.contains('present')?0:document.getElementById('art').offsetTop-90})}}
+function present(on){document.body.classList.toggle('present',on);if(on){scrollTo({top:0});try{document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen()}catch(e){}}else{try{document.fullscreenElement&&document.exitFullscreen()}catch(e){}}}
+document.getElementById('bPres').addEventListener('click',()=>present(true));
+document.getElementById('pExit').addEventListener('click',()=>present(false));
+document.getElementById('pPrev').addEventListener('click',()=>step(-1));
+document.getElementById('pNext').addEventListener('click',()=>step(1));
+document.addEventListener('keydown',e=>{const tg=e.target.tagName;if(tg==='INPUT'||tg==='SELECT'||tg==='TEXTAREA'||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowRight'){step(1)}else if(e.key==='ArrowLeft'){step(-1)}else if(e.key==='p'||e.key==='P'){present(!document.body.classList.contains('present'))}else if(e.key==='Escape'&&document.body.classList.contains('present')){present(false)}});
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&document.body.classList.contains('present'))document.body.classList.remove('present')});
+const TH=['auto','light','dark'],THL={auto:'Automático',light:'Claro',dark:'Oscuro'};
+let th='auto';try{th=localStorage.getItem('senslife-tema')||'auto'}catch(e){}
+function setTh(t){th=t;if(t==='auto')document.documentElement.removeAttribute('data-theme');else document.documentElement.dataset.theme=t;document.getElementById('themeL').textContent=THL[t];try{localStorage.setItem('senslife-tema',t)}catch(e){}}
+setTh(TH.includes(th)?th:'auto');
+document.getElementById('bTheme').addEventListener('click',()=>setTh(TH[(TH.indexOf(th)+1)%3]));
+document.getElementById('bPrint').addEventListener('click',()=>print());
+const toTop=document.getElementById('toTop');
+addEventListener('scroll',()=>toTop.classList.toggle('show',scrollY>700),{passive:true});
+toTop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+
+// Buscador
+const q=document.getElementById('q'),res=document.getElementById('res');
+q.addEventListener('input',()=>{const t=q.value.trim().toLowerCase();if(t.length<3){res.hidden=true;return}
+  const hits=S.map(s=>{const tx=s.textContent.replace(/\s+/g,' ');const k=tx.toLowerCase().indexOf(t);return k<0?null:{id:s.id,t:s.dataset.t,x:tx.slice(Math.max(0,k-40),k+80)}}).filter(Boolean);
+  res.innerHTML=hits.length?hits.map(h=>`<li><a href="#${h.id}"><b>${esc(h.t)}</b>…${esc(h.x)}…</a></li>`).join(''):'<li><a href="#inicio"><b>Sin resultados</b>Prueba con otra palabra.</a></li>';res.hidden=false});
+res.addEventListener('click',()=>{res.hidden=true;q.value=''});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')res.hidden=true});
+})();
+</script>
+</body>
+</html>
