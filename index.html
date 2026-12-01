@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Robots en la línea, ¿personas fuera? · Senslife">
 <meta property="og:description" content="Robots industriales y empleo en la fabricación de autopartes de Coahuila, Nuevo León y Guanajuato, 2018–2025. FCA UNAM.">
-<meta property="og:image" content="https://fadelvega.github.io/senslife-wiki/og-image.png">
+<meta property="og:image" content="og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Robots industriales y empleo en la fabricación de autopartes de Coahuila, Nuevo León y Guanajuato, 2018–2025. Equipo Senslife, FCA UNAM.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -271,7 +271,7 @@ body.present .pbar{display:flex}
     <div><strong>41.4%</strong><span>de la producción nacional de autopartes sale de Coahuila, Guanajuato y Nuevo León (2024)</span></div>
   </div>
   <div class="qa">
-    <div><b>Pregunta principal</b>Entre 2018 y 2025, mientras aumentaba la instalación de robots industriales en la industria automotriz mexicana, ¿la fabricación de autopartes (SCIAN 3363) en Coahuila, Nuevo León y Guanajuato aumentó su producción por persona ocupada sin reducir el número de personas ocupadas?</div>
+    <div><b>Pregunta principal</b>Entre 2018 y 2025, mientras aumentaba la instalación de robots industriales en la industria automotriz mexicana, ¿la fabricación de autopartes en Coahuila, Nuevo León y Guanajuato produjo más por cada trabajador sin reducir su empleo?</div>
     <div><b>Hipótesis</b>Creemos que la producción por persona ocupada creció más rápido que el empleo, pero que el empleo no bajó, porque los robots llegaron junto con inversión nueva y más producción por la relocalización (<span class="term" tabindex="0" data-g="Nearshoring">nearshoring</span>).</div>
     <div><b>Preguntas secundarias</b>1. ¿Cómo cambiaron, año por año, el personal ocupado y el valor de la producción de autopartes según el INEGI? 2. ¿Cuántos robots se instalaron y qué empresas de autopartes de los tres estados anunciaron automatización?</div>
   </div>
@@ -315,7 +315,7 @@ body.present .pbar{display:flex}
   <h3>Qué entendemos por «robot industrial»</h3>
   <p>Una máquina reprogramable que mueve piezas o herramientas en tres o más ejes, según la norma ISO 8373 que usa la Federación Internacional de Robótica (IFR). Incluimos los robots colaborativos y dejamos fuera las máquinas de control numérico, las bandas transportadoras y la automatización por software.</p>
   <h3>Fuentes y método</h3>
-  <p>Combinamos datos oficiales del INEGI (<span class="term" tabindex="0" data-g="EMIM">Encuesta Mensual de la Industria Manufacturera</span> y Censos Económicos), estadísticas de la IFR, estudios académicos y anuncios de empresas. El indicador central es la <span class="term" tabindex="0" data-g="Producción por persona ocupada">producción por persona ocupada</span>: el valor de la producción dividido entre el personal ocupado.</p>
+  <p>Combinamos datos oficiales del INEGI (<span class="term" tabindex="0" data-g="EMIM">Encuesta Mensual de la Industria Manufacturera</span> y Censos Económicos), estadísticas de la IFR, estudios académicos y anuncios de empresas. Medimos cuánto se produce por cada trabajador con la <span class="term" tabindex="0" data-g="Producción por persona ocupada">producción por persona ocupada</span>: el valor de la producción dividido entre el personal ocupado.</p>
   <div class="box"><p><b>Límite principal:</b> la EMIM no publica una serie abierta de la rama 3363 por estado, así que los resultados anuales son nacionales. Para los tres estados usamos los Censos Económicos y los datos de la Industria Nacional de Autopartes (INA).</p></div>
 </section>
 
@@ -463,7 +463,7 @@ body.present .pbar{display:flex}
     <li><b><span class="term" tabindex="0" data-g="Pesos corrientes">Pesos corrientes</span>.</b> Los precios al consumidor subieron más de 40% entre julio de 2018 y noviembre de 2025 (el INPC pasó de 100 a 142.6; INEGI, 2025d). Si los precios de las autopartes subieron algo parecido, la producción real por persona habría crecido mucho menos de 26.6%, o nada. Medida en dólares, la INA reporta que 2025 cerró por debajo de 2023 y 2024.</li>
     <li><b>Otras mediciones dan niveles distintos.</b> La INA reporta unos 869,000 empleos y las Cuentas Nacionales 782,000 puestos en 2022 (INEGI, 2024); la EMIM cubre a menos personas, pero las tres muestran la misma caída reciente.</li>
   </ul>
-  <div class="box ans"><p><b>¿Subió la producción por persona sin que bajara el empleo?</b> No. La producción por persona subió entre 2019 y 2024–2025, pero el personal ocupado bajó en 2024 (−1.4% frente a 2019) y en 2025 (−8.6%).</p></div>
+  <div class="box ans"><p><b>¿Se produjo más por cada trabajador sin reducir el empleo?</b> No. La producción por persona subió entre 2019 y 2024–2025, pero el personal ocupado bajó en 2024 (−1.4% frente a 2019) y en 2025 (−8.6%).</p></div>
 </section>
 
 <!-- ============ 6 OBJECIONES ============ -->
@@ -797,7 +797,7 @@ document.getElementById('htl').innerHTML=H.map(h=>`<div class="${h[3]?'hot':''}"
 const G={
  'SCIAN 3363':'Rama del Sistema de Clasificación Industrial de América del Norte: fabricación de partes para vehículos automotores. Es la industria que estudiamos.',
  'EMIM':'Encuesta Mensual de la Industria Manufacturera del INEGI. Da cada mes el personal ocupado y el valor de la producción por rama. Usamos la serie 2018.',
- 'Producción por persona ocupada':'Valor de la producción dividido entre el personal ocupado. Es nuestra medida de productividad.',
+ 'Producción por persona ocupada':'Valor de la producción dividido entre el personal ocupado. Es como medimos «producir más por cada trabajador» en la pregunta.',
  'Cobot':'Robot colaborativo: diseñado para trabajar junto a personas, sin jaulas, más lento y fácil de programar. La IFR lo considera un tipo de robot industrial.',
  'Densidad de robots':'Robots industriales en operación por cada 10,000 trabajadores de la manufactura. Sirve para comparar países.',
  'Tier 1':'Proveedor de primer nivel: vende directamente a la armadora. Los Tier 2 y Tier 3 le venden a otros proveedores.',
